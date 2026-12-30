@@ -13,8 +13,8 @@ const Header = () => {
   const navLinkStyles = ({ isActive }: { isActive: boolean }) =>
     `${
       isActive
-        ? "text-cyan-600 border-b-2 border-cyan-600 pb-1"
-        : "text-slate-700 hover:text-cyan-600"
+        ? "text-blue-600 border-b-2 border-blue-600 pb-1"
+        : "text-slate-700 hover:text-blue-600"
     } transition text-[14.5px] font-medium`;
 
   const navLinks = [
@@ -36,12 +36,12 @@ const Header = () => {
             onClick={() => setIsOpen(false)}
             className="flex items-center gap-2.5"
           >
-            <span className="flex items-center justify-center w-11 h-11 rounded-full bg-[#e7f7f9] text-[#0e7a8c] text-[20px]">
+            <span className="flex items-center justify-center w-11 h-11 rounded-full bg-[#dddddd] text-[#2a7fba] text-[20px]">
               <FaHeartbeat />
             </span>
             <span className="leading-none">
               <span className="block text-[19px] font-extrabold text-slate-900">
-                Medi<span className="text-[#0e7a8c]">Care</span>
+                Medi<span className="text-[#2a7fba]">Care</span>
               </span>
               <span className="block text-[9px] font-semibold tracking-[0.18em] uppercase text-slate-400 mt-0.5">
                 Healthcare
@@ -68,9 +68,9 @@ const Header = () => {
             
             <a
               href="tel:+15551234567"
-              className="flex items-center gap-2.5 text-slate-700 hover:text-cyan-600 transition-colors duration-200"
+              className="flex items-center gap-2.5 text-slate-700 hover:text-blue-600 transition-colors duration-200"
             >
-              <span className="flex items-center justify-center w-9 h-9 rounded-full bg-[#e7f7f9] text-[#0e7a8c] text-[13px]">
+              <span className="flex items-center justify-center w-9 h-9 rounded-full bg-[#dddddd] text-[#2a7fba] text-[13px]">
                 <FaPhoneAlt />
               </span>
               <span className="text-[14px] font-semibold">
@@ -80,7 +80,7 @@ const Header = () => {
 
             <NavLink
               to="/contact"
-              className="rounded-full bg-[#0e7a8c] hover:bg-[#0b5f6e] text-white text-[13.5px] font-semibold px-6 py-3 transition-colors duration-200"
+              className="rounded-full bg-[#2a7fba] hover:bg-[#246b9b] text-white text-[13.5px] font-semibold px-6 py-3 transition-colors duration-200"
             >
               Book Appointment
             </NavLink>
@@ -128,7 +128,7 @@ const Header = () => {
               href="tel:+15551234567"
               className="flex items-center gap-2.5 text-slate-700"
             >
-              <span className="flex items-center justify-center w-9 h-9 rounded-full bg-[#e7f7f9] text-[#0e7a8c] text-[13px]">
+              <span className="flex items-center justify-center w-9 h-9 rounded-full bg-[#dddddd] text-[#2a7fba] text-[13px]">
                 <FaPhoneAlt />
               </span>
               <span className="text-[14px] font-semibold">
@@ -139,7 +139,7 @@ const Header = () => {
             <NavLink
               to="/contact"
               onClick={toggleMenu}
-              className="rounded-full bg-[#0e7a8c] hover:bg-[#0b5f6e] text-white text-[13.5px] font-semibold px-6 py-3 text-center transition-colors duration-200"
+              className="rounded-full bg-[#2a7fba] hover:bg-[#246b9b] text-white text-[13.5px] font-semibold px-6 py-3 text-center transition-colors duration-200"
             >
               Book Appointment
             </NavLink>

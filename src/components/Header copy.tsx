@@ -12,7 +12,7 @@ const Header = () => {
   };
 
   // Reusable active class styling function
-  const navLinkStyles = ({ isActive }: { isActive: boolean }) => `${isActive ? "text-cyan-600 border-cyan-600 pb-1" : "text-gray-700 hover:text-cyan-600"} transition`;
+  const navLinkStyles = ({ isActive }: { isActive: boolean }) => `${isActive ? "text-blue-600 border-blue-600 pb-1" : "text-gray-700 hover:text-blue-600"} transition`;
 
   return (
     <header className="fixed top-0 left-0 w-full bg-white border-b z-50">

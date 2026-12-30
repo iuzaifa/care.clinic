@@ -26,7 +26,7 @@ const Breadcrumb: React.FC<BreadcrumbProps> = ({
   const resolvedCurrentPage = currentPage ?? title;
 
   return (
-    <section className="relative overflow-hidden bg-slate-100 border-b-2 border-cyan-900/5">
+    <section className="relative overflow-hidden bg-slate-100 border-b-2 border-blue-900/5">
       <div className="relative">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
           {/* Left: Text Content */}
@@ -35,7 +35,7 @@ const Breadcrumb: React.FC<BreadcrumbProps> = ({
             <div className="flex items-center gap-2 text-[13px] font-medium mb-5">
               <NavLink
                 to="/"
-                className="text-[#0e7a8c] hover:text-[#0b5f6e] transition-colors duration-200"
+                className="text-[#2a7fba] hover:text-[#246b9b] transition-colors duration-200"
               >
                 Home
               </NavLink>
@@ -54,7 +54,7 @@ const Breadcrumb: React.FC<BreadcrumbProps> = ({
             )}
 
             {showSearch && (
-              <div className="flex items-center max-w-[420px] rounded-full bg-white border border-slate-200 shadow-[0_10px_30px_rgba(13,60,68,0.08)] overflow-hidden">
+              <div className="flex items-center max-w-[420px] rounded-full bg-white border border-slate-200 shadow-[0_10px_30px_rgba(30,58,138,0.08)] overflow-hidden">
                 <input
                   type="text"
                   placeholder={searchPlaceholder}
@@ -64,7 +64,7 @@ const Breadcrumb: React.FC<BreadcrumbProps> = ({
                 <button
                   type="button"
                   aria-label="Search"
-                  className="flex items-center justify-center w-12 h-12 m-1 rounded-full bg-[#0e7a8c] hover:bg-[#0b5f6e] text-white transition-colors duration-200 flex-shrink-0"
+                  className="flex items-center justify-center w-12 h-12 m-1 rounded-full bg-[#2a7fba] hover:bg-[#246b9b] text-white transition-colors duration-200 flex-shrink-0"
                 >
                   <FaSearch className="text-[14px]" />
                 </button>

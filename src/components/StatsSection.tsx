@@ -18,10 +18,10 @@ const StatsSection: React.FC<StatsSectionProps> = ({
   stats,
 }) => {
   return (
-    <section className="relative px-[5vw] py-20 overflow-hidden bg-gradient-to-br from-[#0b5f6e] via-[#0e7a8c] to-[#0f8ea3]">
+    <section className="relative px-[5vw] py-20 overflow-hidden bg-gradient-to-br from-[#246b9b] via-[#2a7fba] to-[#246b9b]">
       {/* Decorative glow blobs */}
       <div className="pointer-events-none absolute -top-24 -right-24 w-[380px] h-[380px] rounded-full bg-white/10 blur-3xl" />
-      <div className="pointer-events-none absolute -bottom-32 -left-24 w-[420px] h-[420px] rounded-full bg-[#bfe3e9]/10 blur-3xl" />
+      <div className="pointer-events-none absolute -bottom-32 -left-24 w-[420px] h-[420px] rounded-full bg-[#dddddd]/10 blur-3xl" />
 
       {/* Subtle grid pattern */}
       <div
@@ -68,7 +68,7 @@ const StatsSection: React.FC<StatsSectionProps> = ({
 
               <div className="mx-auto mt-3 mb-3 h-[2px] w-8 rounded-full bg-white/30 group-hover:w-12 group-hover:bg-white/60 transition-all duration-300" />
 
-              <p className="text-[13px] font-medium tracking-wide text-[#d6f0f3] uppercase">
+              <p className="text-[13px] font-medium tracking-wide text-[#dddddd] uppercase">
                 {stat.label}
               </p>
 

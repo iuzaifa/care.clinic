@@ -59,7 +59,7 @@ const ServicesSection: React.FC<ServicesSectionProps> = ({
     <section className="bg-white px-[5vw] py-20">
       <div className="max-w-[1320px] mx-auto grid grid-cols-1 lg:grid-cols-[0.8fr_2fr] gap-10 items-start">
         <div>
-          <span className="inline-block text-[13px] font-bold tracking-[0.16em] uppercase text-[#0f8ea3] mb-3">
+          <span className="inline-block text-[13px] font-bold tracking-[0.16em] uppercase text-[#246b9b] mb-3">
             {badgeText}
           </span>
           <h2 className="text-[30px] sm:text-[34px] font-extrabold leading-tight text-slate-900 mb-4">
@@ -72,7 +72,7 @@ const ServicesSection: React.FC<ServicesSectionProps> = ({
             <button
               type="button"
               onClick={onViewAllClick}
-              className="inline-flex items-center gap-2 py-3 px-6 rounded-full border border-[#e4ecee] hover:border-[#1cb3c9] text-slate-800 hover:text-[#0e7a8c] font-semibold text-[14px] transition-colors duration-200"
+              className="inline-flex items-center gap-2 py-3 px-6 rounded-full border border-[#dddddd] hover:border-[#2a7fba] text-slate-800 hover:text-[#2a7fba] font-semibold text-[14px] transition-colors duration-200"
             >
               {viewAllText} <FaArrowRight className="text-[12px]" />
             </button>
@@ -85,9 +85,9 @@ const ServicesSection: React.FC<ServicesSectionProps> = ({
           {displayedServices.map((s) => (
             <div
               key={s.title}
-              className="bg-[#f6fafb] hover:bg-[#eaf6f8] rounded-2xl p-6 text-center transition-colors duration-200 border border-cyan-200/50 hover:border-[#d3e9ec]"
+              className="bg-[#ffffff] hover:bg-[#dddddd] rounded-2xl p-6 text-center transition-colors duration-200 border border-blue-200/50 hover:border-[#dddddd]"
             >
-              <span className="w-14 h-14 mx-auto rounded-full bg-[#e7f7f9] text-[#0e7a8c] flex items-center justify-center text-[22px] mb-4">
+              <span className="w-14 h-14 mx-auto rounded-full bg-[#dddddd] text-[#2a7fba] flex items-center justify-center text-[22px] mb-4">
                 {iconMap[s.icon] ?? <FaHeartbeat />}
               </span>
               <h3 className="text-[15px] font-bold text-slate-900 mb-2">

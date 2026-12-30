@@ -33,14 +33,14 @@ const HeroSection = ({ badge, title, highlight, description, primaryBtnText, sec
 
           {/* Left Content */}
           <div className="w-full lg:w-1/2">
-            <p className="mb-3 text-xs font-semibold uppercase tracking-[4px] text-cyan-600 sm:text-sm">
+            <p className="mb-3 text-xs font-semibold uppercase tracking-[4px] text-blue-600 sm:text-sm">
               {badge}
             </p>
 
             <h1 className="text-4xl font-bold leading-tight text-slate-900 sm:text-5xl lg:text-6xl">
               {title}
               <br />
-              <span className="text-cyan-600">{highlight}</span>
+              <span className="text-blue-600">{highlight}</span>
             </h1>
 
             <p className="mt-6 max-w-lg text-base leading-8 text-gray-700 sm:text-lg">
@@ -49,11 +49,11 @@ const HeroSection = ({ badge, title, highlight, description, primaryBtnText, sec
 
             {/* Buttons */}
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-              <button className="rounded-full bg-cyan-600 px-8 py-4 font-semibold text-white hover:bg-cyan-700">
+              <button className="rounded-full bg-blue-600 px-8 py-4 font-semibold text-white hover:bg-blue-700">
                 {primaryBtnText}
               </button>
 
-              <button className="rounded-full border border-cyan-600 px-8 py-4 font-semibold text-cyan-600 hover:bg-cyan-50">
+              <button className="rounded-full border border-blue-600 px-8 py-4 font-semibold text-blue-600 hover:bg-blue-50">
                 {secondaryBtnText}
               </button>
             </div>
@@ -81,13 +81,13 @@ const HeroSection = ({ badge, title, highlight, description, primaryBtnText, sec
               <input
                 type="text"
                 placeholder="Your Name"
-                className="w-full rounded-lg border border-slate-200 p-3 focus:border-cyan-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 p-3 focus:border-blue-500 focus:outline-none"
               />
 
               <input
                 type="tel"
                 placeholder="Phone Number"
-                className="w-full rounded-lg border border-slate-200 p-3 focus:border-cyan-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 p-3 focus:border-blue-500 focus:outline-none"
               />
 
               <select className="w-full rounded-lg border border-slate-200 p-3">
@@ -110,7 +110,7 @@ const HeroSection = ({ badge, title, highlight, description, primaryBtnText, sec
                 />
               </div>
 
-              <button className="w-full rounded-lg bg-cyan-600 py-3 font-semibold text-white hover:bg-cyan-700">
+              <button className="w-full rounded-lg bg-blue-600 py-3 font-semibold text-white hover:bg-blue-700">
                 Book Now
               </button>
             </form>

@@ -3,7 +3,7 @@ import { FaFacebookSquare, FaTwitter, FaLinkedin } from "react-icons/fa";
 import { FaYoutube, FaSquareInstagram } from "react-icons/fa6";
 
 const social = {
-  common: "p-2 rounded-full text-gray-600 transition-all text-white  bg-cyan-700  text-whiteduration-300 transform hover:scale-110 active:scale-90",
+  common: "p-2 rounded-full text-gray-600 transition-all text-white  bg-blue-700  text-whiteduration-300 transform hover:scale-110 active:scale-90",
   twitter: "hover:bg-[#1DA1F2] hover:text-white",
   linkedin: "hover:bg-[#0A66C2] hover:text-white",
   youtube: "hover:bg-[#FF0000] hover:text-white",

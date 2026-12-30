@@ -46,7 +46,7 @@ const MissionVision: React.FC<MissionVisionProps> = ({
     <section className="bg-slate-50 px-[5vw] py-24">
       <div className="mx-auto max-w-7xl">
         <div className="mb-16 text-center">
-          <span className="rounded-full bg-cyan-100 px-5 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-cyan-700">
+          <span className="rounded-full bg-blue-100 px-5 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-blue-700">
             {badge}
           </span>
 
@@ -57,7 +57,7 @@ const MissionVision: React.FC<MissionVisionProps> = ({
 
         <div className="grid gap-8 lg:grid-cols-3">
           <div className="group rounded-3xl border border-slate-100 bg-white p-10 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
-            <div className="mb-8 flex h-16 w-16 items-center justify-center rounded-2xl bg-cyan-100 text-2xl text-cyan-700 transition group-hover:bg-cyan-600 group-hover:text-white">
+            <div className="mb-8 flex h-16 w-16 items-center justify-center rounded-2xl bg-blue-100 text-2xl text-blue-700 transition group-hover:bg-blue-600 group-hover:text-white">
               <MissionIcon />
             </div>
 
@@ -70,12 +70,12 @@ const MissionVision: React.FC<MissionVisionProps> = ({
             </p>
           </div>
 
-          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-cyan-600 to-cyan-500 p-10 text-center shadow-xl">
+          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-blue-600 to-blue-500 p-10 text-center shadow-xl">
             <div className="absolute -right-10 -top-10 h-40 w-40 rounded-full bg-white/10" />
             <div className="absolute -bottom-10 -left-10 h-40 w-40 rounded-full bg-white/5" />
 
             <div className="relative z-10">
-              <div className="mx-auto mb-8 flex h-28 w-28 items-center justify-center rounded-full bg-white text-5xl text-cyan-600 shadow-lg">
+              <div className="mx-auto mb-8 flex h-28 w-28 items-center justify-center rounded-full bg-white text-5xl text-blue-600 shadow-lg">
                 <CenterIcon />
               </div>
 
@@ -83,7 +83,7 @@ const MissionVision: React.FC<MissionVisionProps> = ({
                 Caring For Life
               </h3>
 
-              <p className="leading-8 text-cyan-100">
+              <p className="leading-8 text-blue-100">
                 Every patient deserves compassionate care backed by modern
                 technology and experienced medical professionals.
               </p>
@@ -91,7 +91,7 @@ const MissionVision: React.FC<MissionVisionProps> = ({
           </div>
 
           <div className="group rounded-3xl border border-slate-100 bg-white p-10 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
-            <div className="mb-8 flex h-16 w-16 items-center justify-center rounded-2xl bg-cyan-100 text-2xl text-cyan-700 transition group-hover:bg-cyan-600 group-hover:text-white">
+            <div className="mb-8 flex h-16 w-16 items-center justify-center rounded-2xl bg-blue-100 text-2xl text-blue-700 transition group-hover:bg-blue-600 group-hover:text-white">
               <VisionIcon />
             </div>
 

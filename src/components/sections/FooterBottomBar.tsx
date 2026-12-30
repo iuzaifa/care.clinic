@@ -12,7 +12,7 @@ const FooterBottomBar = () => {
             <Paragraph size="xs" variant="muted">
               &copy; Copyright 2021. Design by Abu Huzaifa
             </Paragraph>
-            <button onClick={() => navigate("/")} className="bg-cyan-700 text-white p-3 rounded-full cursor-pointer">
+            <button onClick={() => navigate("/")} className="bg-blue-700 text-white p-3 rounded-full cursor-pointer">
               <FaChevronUp />
             </button>
           </div>

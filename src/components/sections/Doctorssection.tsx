@@ -42,12 +42,12 @@ const DoctorsSection: React.FC<DoctorsProps> = ({
   const displayedDoctors = limit ? doctors.slice(0, limit) : doctors;
 
   return (
-    <section className="bg-[#eaf6f8] px-[5vw] py-20">
+    <section className="bg-[#dddddd] px-[5vw] py-20">
       <div className="max-w-[1320px] mx-auto">
         {/* Header */}
         <div className="flex flex-wrap items-end justify-between gap-4 mb-10">
           <div>
-            <span className="inline-block text-[13px] font-bold tracking-[0.16em] uppercase text-[#0f8ea3] mb-3">
+            <span className="inline-block text-[13px] font-bold tracking-[0.16em] uppercase text-[#246b9b] mb-3">
               {badgeText}
             </span>
             <h2 className="text-[28px] sm:text-[32px] font-extrabold leading-tight text-slate-900">
@@ -64,7 +64,7 @@ const DoctorsSection: React.FC<DoctorsProps> = ({
   <button
     type="button"
     onClick={onViewAllClick}
-    className="inline-flex items-center gap-2 text-[#0e7a8c] font-semibold text-[14px] hover:text-[#0b5f6e] transition-colors duration-200"
+    className="inline-flex items-center gap-2 text-[#2a7fba] font-semibold text-[14px] hover:text-[#246b9b] transition-colors duration-200"
   >
     {!hideViewAllText && (<>View All Doctors <FaArrowRight className="text-[12px]" /></>)} 
   </button>
@@ -78,7 +78,7 @@ const DoctorsSection: React.FC<DoctorsProps> = ({
           {displayedDoctors.map((doc) => (
             <div
               key={doc.name}
-              className="bg-white rounded-2xl overflow-hidden shadow-[0_10px_30px_rgba(13,60,68,0.06)]"
+              className="bg-white rounded-2xl overflow-hidden shadow-[0_10px_30px_rgba(30,58,138,0.06)]"
             >
               <div className="aspect-[4/3.4] overflow-hidden">
                 <img
@@ -91,7 +91,7 @@ const DoctorsSection: React.FC<DoctorsProps> = ({
                 <h3 className="text-[15px] font-bold text-slate-900 mb-1">
                   {doc.name}
                 </h3>
-                <p className="text-[13px] text-[#0e7a8c] font-medium mb-3">
+                <p className="text-[13px] text-[#2a7fba] font-medium mb-3">
                   {doc.specialty}
                 </p>
                 <div className="flex items-center justify-between">
@@ -103,7 +103,7 @@ const DoctorsSection: React.FC<DoctorsProps> = ({
                   <button
                     type="button"
                     aria-label="Save doctor"
-                    className="text-slate-300 hover:text-[#0e7a8c] text-[14px] transition-colors duration-200"
+                    className="text-slate-300 hover:text-[#2a7fba] text-[14px] transition-colors duration-200"
                   >
                     <FaRegBookmark />
                   </button>

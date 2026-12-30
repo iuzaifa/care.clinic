@@ -43,11 +43,11 @@ const FaqSection: React.FC<FaqSectionProps> = ({
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="bg-[#f6fafb] px-[5vw] py-20">
+    <section className="bg-[#ffffff] px-[5vw] py-20">
       <div className="max-w-[820px] mx-auto">
         <div className="text-center mb-12">
-          <span className="inline-flex items-center gap-2 text-[12px] font-bold tracking-[0.18em] uppercase text-[#0e7a8c] mb-4 px-4 py-1.5 rounded-full bg-white border border-[#cdeef2]">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#0e7a8c]" />
+          <span className="inline-flex items-center gap-2 text-[12px] font-bold tracking-[0.18em] uppercase text-[#2a7fba] mb-4 px-4 py-1.5 rounded-full bg-white border border-[#dddddd]">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#2a7fba]" />
             {badgeText}
           </span>
           <h2 className="text-[28px] sm:text-[32px] font-extrabold leading-tight text-slate-900">
@@ -72,7 +72,7 @@ const FaqSection: React.FC<FaqSectionProps> = ({
                     {faq.question}
                   </span>
                   <FaChevronDown
-                    className={`text-[#0e7a8c] text-[13px] flex-shrink-0 transition-transform duration-300 ${
+                    className={`text-[#2a7fba] text-[13px] flex-shrink-0 transition-transform duration-300 ${
                       isOpen ? "rotate-180" : ""
                     }`}
                   />

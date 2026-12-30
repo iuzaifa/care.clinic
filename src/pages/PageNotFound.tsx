@@ -7,11 +7,11 @@ const NotFound = () => {
         <div className="grid items-center gap-12 lg:grid-cols-2">
           {/* Left */}
           <div>
-            <span className="rounded-full bg-cyan-100 px-4 py-2 text-sm font-semibold uppercase tracking-widest text-cyan-600">
+            <span className="rounded-full bg-blue-100 px-4 py-2 text-sm font-semibold uppercase tracking-widest text-blue-600">
               Error 404
             </span>
 
-            <h1 className="mt-6 text-7xl font-extrabold text-cyan-600 md:text-8xl">
+            <h1 className="mt-6 text-7xl font-extrabold text-blue-600 md:text-8xl">
               404
             </h1>
 
@@ -27,14 +27,14 @@ const NotFound = () => {
             <div className="mt-8 flex flex-wrap gap-4">
               <Link
                 to="/"
-                className="rounded-full bg-cyan-600 px-8 py-4 font-semibold text-white transition hover:bg-cyan-700"
+                className="rounded-full bg-blue-600 px-8 py-4 font-semibold text-white transition hover:bg-blue-700"
               >
                 Back Home
               </Link>
 
               <Link
                 to="/contact"
-                className="rounded-full border border-cyan-600 px-8 py-4 font-semibold text-cyan-600 transition hover:bg-cyan-50"
+                className="rounded-full border border-blue-600 px-8 py-4 font-semibold text-blue-600 transition hover:bg-blue-50"
               >
                 Contact Us
               </Link>
@@ -43,9 +43,9 @@ const NotFound = () => {
 
           {/* Right */}
           <div className="flex justify-center">
-            <div className="flex h-[320px] w-[320px] items-center justify-center rounded-full bg-cyan-100">
+            <div className="flex h-[320px] w-[320px] items-center justify-center rounded-full bg-blue-100">
               <div className="text-center">
-                <h1 className="text-8xl font-extrabold text-cyan-600">
+                <h1 className="text-8xl font-extrabold text-blue-600">
                   404
                 </h1>
                 <p className="mt-2 text-lg font-medium text-slate-700">

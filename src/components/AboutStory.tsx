@@ -40,7 +40,7 @@ const AboutStory: React.FC<AboutStoryProps> = ({
         </div>
 
         <div>
-          <span className="inline-block text-[13px] font-bold tracking-[0.16em] uppercase text-[#0f8ea3] mb-3">
+          <span className="inline-block text-[13px] font-bold tracking-[0.16em] uppercase text-[#246b9b] mb-3">
             {badgeText}
           </span>
           <h2 className="text-[28px] sm:text-[32px] font-extrabold leading-tight text-slate-900 mb-5">
@@ -53,7 +53,7 @@ const AboutStory: React.FC<AboutStoryProps> = ({
           <ul className="flex flex-col gap-4 mb-8">
             {points.map((point) => (
               <li key={point} className="flex items-center gap-3">
-                <span className="text-[#0e7a8c] text-[17px] flex-shrink-0">
+                <span className="text-[#2a7fba] text-[17px] flex-shrink-0">
                   <FaCheckCircle />
                 </span>
                 <span className="text-[14.5px] text-slate-700">{point}</span>
@@ -65,7 +65,7 @@ const AboutStory: React.FC<AboutStoryProps> = ({
             <button
               type="button"
               onClick={onButtonClick}
-              className="inline-flex items-center gap-2 py-3 px-6 rounded-full border border-[#e4ecee] hover:border-[#1cb3c9] text-slate-800 hover:text-[#0e7a8c] font-semibold text-[14px] transition-colors duration-200"
+              className="inline-flex items-center gap-2 py-3 px-6 rounded-full border border-[#dddddd] hover:border-[#2a7fba] text-slate-800 hover:text-[#2a7fba] font-semibold text-[14px] transition-colors duration-200"
             >
               {buttonText} <FaArrowRight className="text-[12px]" />
             </button>

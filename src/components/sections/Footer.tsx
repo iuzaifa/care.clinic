@@ -31,12 +31,12 @@ const Footer = () => {
                   return (
                     <li key={idx} className="flex items-center gap-1 group cursor-pointer mb-3 text-base">
                       {Icon && (
-                        <span className="text-cyan-600 transition-transform duration-300 group-hover:translate-x-1">
+                        <span className="text-blue-600 transition-transform duration-300 group-hover:translate-x-1">
                           <Icon size={16} />
                         </span>
                       )}
 
-                      <Link to={item.href} className="transition-colors duration-300 group-hover:text-cyan-600">
+                      <Link to={item.href} className="transition-colors duration-300 group-hover:text-blue-600">
                         {item.title}
                       </Link>
                     </li>
@@ -54,12 +54,12 @@ const Footer = () => {
                   return (
                     <li key={idx} className="flex items-center gap-1 group cursor-pointer mb-3 text-base">
                       {Icon && (
-                        <span className="text-cyan-600 transition-transform duration-300 group-hover:translate-x-1">
+                        <span className="text-blue-600 transition-transform duration-300 group-hover:translate-x-1">
                           <Icon size={16} />
                         </span>
                       )}
 
-                      <Link to={item.href} className="transition-colors duration-300 group-hover:text-cyan-600">
+                      <Link to={item.href} className="transition-colors duration-300 group-hover:text-blue-600">
                         {item.title}
                       </Link>
                     </li>

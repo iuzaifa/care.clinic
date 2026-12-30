@@ -62,8 +62,8 @@ const BlogListSection: React.FC<BlogListSectionProps> = ({
               }}
               className={`px-5 py-2.5 rounded-full text-[13px] font-semibold border transition-colors duration-200 ${
                 activeCategory === cat.name
-                  ? "bg-[#0e7a8c] text-white border-[#0e7a8c]"
-                  : "bg-white text-slate-600 border-slate-200 hover:border-[#1cb3c9] hover:text-[#0e7a8c]"
+                  ? "bg-[#2a7fba] text-white border-[#2a7fba]"
+                  : "bg-white text-slate-600 border-slate-200 hover:border-[#2a7fba] hover:text-[#2a7fba]"
               }`}
             >
               {cat.name} ({cat.count})
@@ -96,8 +96,8 @@ const BlogListSection: React.FC<BlogListSectionProps> = ({
                     onClick={() => setPage(i + 1)}
                     className={`w-10 h-10 rounded-full text-[13px] font-semibold transition-colors duration-200 ${
                       page === i + 1
-                        ? "bg-[#0e7a8c] text-white"
-                        : "bg-[#f6fafb] text-slate-600 hover:bg-[#eaf6f8]"
+                        ? "bg-[#2a7fba] text-white"
+                        : "bg-[#ffffff] text-slate-600 hover:bg-[#dddddd]"
                     }`}
                   >
                     {i + 1}

@@ -28,7 +28,7 @@ const variantMap = {
   danger: "text-red-600",
   inverse: "text-white",
   dark: "text-black",
-  primary: "text-cyan-700",
+  primary: "text-blue-700",
 };
 
 const Paragraph = ({ children, className = "", size = "sm", leading = "normal", variant = "default" }: ParagraphProps) => {

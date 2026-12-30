@@ -22,7 +22,7 @@ const HowItWorks: React.FC<HowItWorksProps> = ({
   return (
     <section className="bg-white px-[5vw] py-20">
       <div className="mx-auto max-w-[1320px] text-center">
-        <span className="mb-3 inline-block text-[13px] font-bold uppercase tracking-[0.16em] text-[#0f8ea3]">
+        <span className="mb-3 inline-block text-[13px] font-bold uppercase tracking-[0.16em] text-[#246b9b]">
           {badge}
         </span>
 
@@ -40,15 +40,15 @@ const HowItWorks: React.FC<HowItWorksProps> = ({
                 className="relative flex flex-col items-center"
               >
                 {i < Math.min(steps.length, 4) - 1 && (
-                  <span className="absolute left-1/2 top-7 z-0 hidden h-px w-full border-t border-dashed border-[#cfe6ea] lg:block" />
+                  <span className="absolute left-1/2 top-7 z-0 hidden h-px w-full border-t border-dashed border-[#dddddd] lg:block" />
                 )}
 
                 <div className="relative z-10 mb-5">
-                  <span className="flex h-16 w-16 items-center justify-center rounded-full bg-[#e7f7f9] text-[24px] text-[#0e7a8c]">
+                  <span className="flex h-16 w-16 items-center justify-center rounded-full bg-[#dddddd] text-[24px] text-[#2a7fba]">
                     <Icon />
                   </span>
 
-                  <span className="absolute -bottom-2 -right-2 flex h-7 w-7 items-center justify-center rounded-full bg-[#0e7a8c] text-[11px] font-bold text-white">
+                  <span className="absolute -bottom-2 -right-2 flex h-7 w-7 items-center justify-center rounded-full bg-[#2a7fba] text-[11px] font-bold text-white">
                     {step.number}
                   </span>
                 </div>

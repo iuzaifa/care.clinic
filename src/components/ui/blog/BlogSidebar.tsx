@@ -18,7 +18,7 @@ const BlogSidebar: React.FC<BlogSidebarProps> = ({
   return (
     <aside className="flex flex-col gap-6">
       {/* Search */}
-      <div className="bg-[#f6fafb] rounded-2xl p-6">
+      <div className="bg-[#ffffff] rounded-2xl p-6">
         <h3 className="text-[15px] font-bold text-slate-900 mb-4">
           Search Articles
         </h3>
@@ -27,14 +27,14 @@ const BlogSidebar: React.FC<BlogSidebarProps> = ({
             type="text"
             placeholder="Search..."
             onChange={(e) => onSearch?.(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-white py-3 pl-4 pr-10 text-[13.5px] outline-none focus:border-[#1cb3c9]"
+            className="w-full rounded-xl border border-slate-200 bg-white py-3 pl-4 pr-10 text-[13.5px] outline-none focus:border-[#2a7fba]"
           />
           <FaSearch className="absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 text-[13px]" />
         </div>
       </div>
 
       {/* Categories */}
-      <div className="bg-[#f6fafb] rounded-2xl p-6">
+      <div className="bg-[#ffffff] rounded-2xl p-6">
         <h3 className="text-[15px] font-bold text-slate-900 mb-4">
           Categories
         </h3>
@@ -44,7 +44,7 @@ const BlogSidebar: React.FC<BlogSidebarProps> = ({
               <button
                 type="button"
                 onClick={() => onCategoryClick?.(cat.name)}
-                className="w-full flex items-center justify-between py-2.5 px-3 rounded-lg text-[13.5px] text-slate-600 hover:bg-white hover:text-[#0e7a8c] transition-colors duration-200"
+                className="w-full flex items-center justify-between py-2.5 px-3 rounded-lg text-[13.5px] text-slate-600 hover:bg-white hover:text-[#2a7fba] transition-colors duration-200"
               >
                 <span>{cat.name}</span>
                 <span className="text-[11.5px] text-slate-400">
@@ -57,7 +57,7 @@ const BlogSidebar: React.FC<BlogSidebarProps> = ({
       </div>
 
       {/* Recent Posts */}
-      <div className="bg-[#f6fafb] rounded-2xl p-6">
+      <div className="bg-[#ffffff] rounded-2xl p-6">
         <h3 className="text-[15px] font-bold text-slate-900 mb-4">
           Recent Posts
         </h3>
@@ -72,7 +72,7 @@ const BlogSidebar: React.FC<BlogSidebarProps> = ({
                 className="w-16 h-16 rounded-xl object-cover flex-shrink-0"
               />
               <div>
-                <h4 className="text-[13px] font-semibold text-slate-800 leading-snug line-clamp-2 group-hover:text-[#0e7a8c] transition-colors duration-200">
+                <h4 className="text-[13px] font-semibold text-slate-800 leading-snug line-clamp-2 group-hover:text-[#2a7fba] transition-colors duration-200">
                   {post.title}
                 </h4>
                 <span className="text-[11.5px] text-slate-400">
@@ -85,9 +85,9 @@ const BlogSidebar: React.FC<BlogSidebarProps> = ({
       </div>
 
       {/* Newsletter */}
-      <div className="rounded-2xl p-6 bg-gradient-to-br from-[#0e7a8c] to-[#0f8ea3] text-white">
+      <div className="rounded-2xl p-6 bg-gradient-to-br from-[#2a7fba] to-[#246b9b] text-white">
         <h3 className="text-[15px] font-bold mb-2">Stay Updated</h3>
-        <p className="text-[13px] text-[#d6f0f3] leading-relaxed mb-4">
+        <p className="text-[13px] text-[#dddddd] leading-relaxed mb-4">
           Get the latest health tips delivered to your inbox.
         </p>
         <input
@@ -97,7 +97,7 @@ const BlogSidebar: React.FC<BlogSidebarProps> = ({
         />
         <button
           type="button"
-          className="w-full flex items-center justify-center gap-2 rounded-xl bg-white text-[#0e7a8c] py-2.5 text-[13px] font-semibold hover:bg-[#eaf6f8] transition-colors duration-200"
+          className="w-full flex items-center justify-center gap-2 rounded-xl bg-white text-[#2a7fba] py-2.5 text-[13px] font-semibold hover:bg-[#dddddd] transition-colors duration-200"
         >
           Subscribe <FaArrowRight className="text-[11px]" />
         </button>

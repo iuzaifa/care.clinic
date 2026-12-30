@@ -31,8 +31,8 @@ const ContactFormSection: React.FC<ContactFormSectionProps> = ({
       <div className="max-w-[1320px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
         {/* Left: Form */}
         <div>
-          <span className="inline-flex items-center gap-2 text-[12px] font-bold tracking-[0.18em] uppercase text-[#0e7a8c] mb-4 px-4 py-1.5 rounded-full bg-[#e7f7f9] border border-[#cdeef2]">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#0e7a8c]" />
+          <span className="inline-flex items-center gap-2 text-[12px] font-bold tracking-[0.18em] uppercase text-[#2a7fba] mb-4 px-4 py-1.5 rounded-full bg-[#dddddd] border border-[#dddddd]">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#2a7fba]" />
             {badgeText}
           </span>
           <h2 className="text-[28px] sm:text-[34px] font-extrabold leading-tight text-slate-900 mb-3">
@@ -43,8 +43,8 @@ const ContactFormSection: React.FC<ContactFormSectionProps> = ({
           </p>
 
           {submitted ? (
-            <div className="rounded-2xl bg-[#eaf6f8] border border-[#cdeef2] p-8 text-center">
-              <span className="inline-flex w-14 h-14 items-center justify-center rounded-full bg-[#0e7a8c] text-white text-[22px] mb-4">
+            <div className="rounded-2xl bg-[#dddddd] border border-[#dddddd] p-8 text-center">
+              <span className="inline-flex w-14 h-14 items-center justify-center rounded-full bg-[#2a7fba] text-white text-[22px] mb-4">
                 <FaCheckCircle />
               </span>
               <h3 className="text-[17px] font-bold text-slate-900 mb-2">
@@ -63,14 +63,14 @@ const ContactFormSection: React.FC<ContactFormSectionProps> = ({
                   type="text"
                   required
                   placeholder="Full Name"
-                  className="w-full rounded-xl border border-slate-200 p-3.5 text-[13.5px] outline-none focus:border-[#1cb3c9]"
+                  className="w-full rounded-xl border border-slate-200 p-3.5 text-[13.5px] outline-none focus:border-[#2a7fba]"
                 />
                 <input
                   name="phone"
                   type="tel"
                   required
                   placeholder="Phone Number"
-                  className="w-full rounded-xl border border-slate-200 p-3.5 text-[13.5px] outline-none focus:border-[#1cb3c9]"
+                  className="w-full rounded-xl border border-slate-200 p-3.5 text-[13.5px] outline-none focus:border-[#2a7fba]"
                 />
               </div>
 
@@ -79,14 +79,14 @@ const ContactFormSection: React.FC<ContactFormSectionProps> = ({
                 type="email"
                 required
                 placeholder="Email Address"
-                className="w-full rounded-xl border border-slate-200 p-3.5 text-[13.5px] outline-none focus:border-[#1cb3c9]"
+                className="w-full rounded-xl border border-slate-200 p-3.5 text-[13.5px] outline-none focus:border-[#2a7fba]"
               />
 
               <select
                 name="subject"
                 required
                 defaultValue=""
-                className="w-full rounded-xl border border-slate-200 p-3.5 text-[13.5px] text-slate-500 outline-none focus:border-[#1cb3c9]"
+                className="w-full rounded-xl border border-slate-200 p-3.5 text-[13.5px] text-slate-500 outline-none focus:border-[#2a7fba]"
               >
                 <option value="" disabled>
                   Select Subject
@@ -102,12 +102,12 @@ const ContactFormSection: React.FC<ContactFormSectionProps> = ({
                 required
                 rows={5}
                 placeholder="Your Message"
-                className="w-full rounded-xl border border-slate-200 p-3.5 text-[13.5px] outline-none focus:border-[#1cb3c9] resize-none"
+                className="w-full rounded-xl border border-slate-200 p-3.5 text-[13.5px] outline-none focus:border-[#2a7fba] resize-none"
               />
 
               <button
                 type="submit"
-                className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-[#0e7a8c] hover:bg-[#0b5f6e] text-white font-semibold text-[14px] py-4 px-8 transition-colors duration-200 sm:w-fit"
+                className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-[#2a7fba] hover:bg-[#246b9b] text-white font-semibold text-[14px] py-4 px-8 transition-colors duration-200 sm:w-fit"
               >
                 Send Message <FaArrowRight className="text-[12px]" />
               </button>
@@ -116,7 +116,7 @@ const ContactFormSection: React.FC<ContactFormSectionProps> = ({
         </div>
 
         {/* Right: Map */}
-        <div className="rounded-3xl overflow-hidden shadow-[0_20px_50px_-15px_rgba(13,60,68,0.15)] h-full min-h-[420px]">
+        <div className="rounded-3xl overflow-hidden shadow-[0_20px_50px_-15px_rgba(30,58,138,0.15)] h-full min-h-[420px]">
           <iframe
             src={mapEmbedUrl}
             width="100%"

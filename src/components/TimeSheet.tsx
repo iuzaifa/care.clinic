@@ -14,9 +14,9 @@ export const TimeSheet = () => {
             <table className="w-full text-left border-collapse min-w-[500px]">
               <thead>
                 <tr className="bg-gray-50 border-b border-gray-200/80">
-                  <th className="p-4 font-semibold text-sm text-cyan-600">Doctor</th>
-                  <th className="p-4 font-semibold text-sm text-cyan-600">Time</th>
-                  <th className="p-4 font-semibold text-sm text-cyan-600">Break</th>
+                  <th className="p-4 font-semibold text-sm text-blue-600">Doctor</th>
+                  <th className="p-4 font-semibold text-sm text-blue-600">Time</th>
+                  <th className="p-4 font-semibold text-sm text-blue-600">Break</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-gray-100">
@@ -32,25 +32,25 @@ export const TimeSheet = () => {
       </div>
 
       {/* Right Section: Quick Contacts (Takes 1 column, styled card) */}
-      <div className="bg-cyan-600 text-white p-6 sm:p-10 flex flex-col justify-center">
+      <div className="bg-blue-600 text-white p-6 sm:p-10 flex flex-col justify-center">
         <h3 className="font-bold text-xl sm:text-2xl mb-4">Quick Contacts</h3>
         <Paragraph className="text-white mb-6 text-sm sm:text-base">Please feel free to contact our friendly staff with any medical enquiry.</Paragraph>
 
         <ul className="space-y-4 text-sm sm:text-base">
-          <li className="flex flex-col sm:flex-row sm:justify-between border-b border-cyan-500/50 pb-2">
-            <span className="font-medium text-cyan-200">Hospital Line:</span>
+          <li className="flex flex-col sm:flex-row sm:justify-between border-b border-blue-500/50 pb-2">
+            <span className="font-medium text-blue-200">Hospital Line:</span>
             <span className="font-semibold">+91 987654321</span>
           </li>
-          <li className="flex flex-col sm:flex-row sm:justify-between border-b border-cyan-500/50 pb-2">
-            <span className="font-medium text-cyan-200">Emergency Line:</span>
+          <li className="flex flex-col sm:flex-row sm:justify-between border-b border-blue-500/50 pb-2">
+            <span className="font-medium text-blue-200">Emergency Line:</span>
             <span className="font-semibold">102</span>
           </li>
-          <li className="flex flex-col sm:flex-row sm:justify-between border-b border-cyan-500/50 pb-2">
-            <span className="font-medium text-cyan-200">Location:</span>
+          <li className="flex flex-col sm:flex-row sm:justify-between border-b border-blue-500/50 pb-2">
+            <span className="font-medium text-blue-200">Location:</span>
             <span>New Delhi</span>
           </li>
           <li className="flex flex-col sm:flex-row sm:justify-between pb-2">
-            <span className="font-medium text-cyan-200">Mon - Fri:</span>
+            <span className="font-medium text-blue-200">Mon - Fri:</span>
             <span>08:00 am - 10:00 pm</span>
           </li>
         </ul>

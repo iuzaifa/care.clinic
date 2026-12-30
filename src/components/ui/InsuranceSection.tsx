@@ -19,7 +19,7 @@ const InsuranceSection: React.FC<InsuranceSectionProps> = ({
   providers,
 }) => {
   return (
-    <section className="bg-[#0e7a8c] px-[5vw] py-16">
+    <section className="bg-[#2a7fba] px-[5vw] py-16">
       <div className="max-w-[1320px] mx-auto text-center">
         <span className="inline-flex items-center gap-2 text-[12px] font-bold tracking-[0.18em] uppercase text-white/90 mb-3 px-4 py-1.5 rounded-full bg-white/10 border border-white/20">
           {badgeText}
@@ -27,7 +27,7 @@ const InsuranceSection: React.FC<InsuranceSectionProps> = ({
         <h2 className="text-[24px] sm:text-[28px] font-extrabold text-white mb-2">
           {title}
         </h2>
-        <p className="text-[13.5px] text-[#d6f0f3] mb-10 max-w-[480px] mx-auto">
+        <p className="text-[13.5px] text-[#dddddd] mb-10 max-w-[480px] mx-auto">
           {subtitle}
         </p>
 
