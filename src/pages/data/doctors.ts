@@ -1,112 +1,169 @@
+export type DoctorRecord = {
+  name: string;
+  specialty: string;
+  rating: number;
+  photo: string;
+  availableDays: string;
+  offDay: string;
+  clinicHours: string;
+  breakTime: string;
+  unavailableDates?: string[];
+};
 
-export const doctorsData = [
+export const doctorsData: DoctorRecord[] = [
   {
-    "name": "Dr. John Smith",
-    "specialty": "Cardiologist",
-    "rating": 5,
-    "photo": "https://images.unsplash.com/photo-1622902046580-2b47f47f5471?auto=format&fit=crop&w=400&q=80"
+    name: "Dr. John Smith",
+    specialty: "Cardiologist",
+    rating: 5,
+    photo: "https://images.unsplash.com/photo-1622902046580-2b47f47f5471?auto=format&fit=crop&w=800&q=80",
+    availableDays: "Monday – Saturday",
+    offDay: "Sunday",
+    clinicHours: "9:00 AM – 5:00 PM",
+    breakTime: "1:00 PM – 2:00 PM",
+    unavailableDates: ["2027-01-01"],
   },
   {
-    "name": "Dr. Sarah Taylor",
-    "specialty": "Neurologist",
-    "rating": 5,
-    "photo": "https://images.unsplash.com/photo-1594824388853-d0c2d4e5a7c1?auto=format&fit=crop&w=400&q=80"
+    name: "Dr. Sarah Taylor",
+    specialty: "Neurologist",
+    rating: 5,
+    photo: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80",
+    availableDays: "Monday – Saturday",
+    offDay: "Sunday",
+    clinicHours: "10:00 AM – 6:00 PM",
+    breakTime: "1:00 PM – 2:00 PM",
+    unavailableDates: ["2027-01-02"],
   },
   {
-    "name": "Dr. Michael Brown",
-    "specialty": "Orthopedic Surgeon",
-    "rating": 5,
-    "photo": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=400&q=80"
+    name: "Dr. Michael Brown",
+    specialty: "Orthopedic Surgeon",
+    rating: 5,
+    photo: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80",
+    availableDays: "Monday – Saturday",
+    offDay: "Sunday",
+    clinicHours: "9:00 AM – 4:00 PM",
+    breakTime: "12:30 PM – 1:30 PM",
+    unavailableDates: ["2027-01-04"],
   },
   {
-    "name": "Dr. Emily Davis",
-    "specialty": "Pediatrician",
-    "rating": 5,
-    "photo": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=400&q=80"
+    name: "Dr. Emily Davis",
+    specialty: "Pediatrician",
+    rating: 5,
+    photo: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80",
+    availableDays: "Monday – Saturday",
+    offDay: "Sunday",
+    clinicHours: "8:30 AM – 3:30 PM",
+    breakTime: "12:00 PM – 1:00 PM",
+    unavailableDates: ["2027-01-05"],
   },
   {
-    "name": "Dr. Alex Johnson",
-    "specialty": "Dermatologist",
-    "rating": 4,
-    "photo": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=400&q=80"
+    name: "Dr. Alex Johnson",
+    specialty: "Dermatologist",
+    rating: 4,
+    photo: "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=800&q=80",
+    availableDays: "Monday – Saturday",
+    offDay: "Sunday",
+    clinicHours: "10:00 AM – 6:00 PM",
+    breakTime: "2:00 PM – 3:00 PM",
+    unavailableDates: ["2027-01-06"],
   },
   {
-    "name": "Dr. Priya Nair",
-    "specialty": "Gynecologist",
-    "rating": 5,
-    "photo": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=400&q=80"
+    name: "Dr. Priya Nair",
+    specialty: "Gynecologist",
+    rating: 5,
+    photo: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80",
+    availableDays: "Monday – Saturday",
+    offDay: "Sunday",
+    clinicHours: "9:00 AM – 5:00 PM",
+    breakTime: "1:00 PM – 2:00 PM",
   },
   {
-    "name": "Dr. Rohan Singh",
-    "specialty": "ENT Specialist",
-    "rating": 4,
-    "photo": "https://images.unsplash.com/photo-1622902046580-2b47f47f5471?auto=format&fit=crop&w=400&q=80"
+    name: "Dr. Rohan Singh",
+    specialty: "ENT Specialist",
+    rating: 4,
+    photo: "https://images.unsplash.com/photo-1622902046580-2b47f47f5471?auto=format&fit=crop&w=800&q=80",
+    availableDays: "Monday – Saturday",
+    offDay: "Sunday",
+    clinicHours: "11:00 AM – 7:00 PM",
+    breakTime: "3:00 PM – 4:00 PM",
   },
   {
-    "name": "Dr. Lisa Wong",
-    "specialty": "Psychiatrist",
-    "rating": 5,
-    "photo": "https://images.unsplash.com/photo-1594824388853-d0c2d4e5a7c1?auto=format&fit=crop&w=400&q=80"
-  }
-  ,
-  {
-    "name": "Dr. Rohan Singh",
-    "specialty": "ENT Specialist",
-    "rating": 4,
-    "photo": "https://images.unsplash.com/photo-1622902046580-2b47f47f5471?auto=format&fit=crop&w=400&q=80"
+    name: "Dr. Lisa Wong",
+    specialty: "Psychiatrist",
+    rating: 5,
+    photo: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80",
+    availableDays: "Monday – Saturday",
+    offDay: "Sunday",
+    clinicHours: "9:00 AM – 5:00 PM",
+    breakTime: "1:00 PM – 2:00 PM",
   },
   {
-    "name": "Dr. Lisa Wong",
-    "specialty": "Psychiatrist",
-    "rating": 5,
-    "photo": "https://images.unsplash.com/photo-1594824388853-d0c2d4e5a7c1?auto=format&fit=crop&w=400&q=80"
+    name: "Dr. Kevin Shah",
+    specialty: "Oncologist",
+    rating: 5,
+    photo: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80",
+    availableDays: "Monday – Saturday",
+    offDay: "Sunday",
+    clinicHours: "9:30 AM – 5:30 PM",
+    breakTime: "1:00 PM – 2:00 PM",
   },
   {
-    "name": "Dr. Rohan Singh",
-    "specialty": "ENT Specialist",
-    "rating": 4,
-    "photo": "https://images.unsplash.com/photo-1622902046580-2b47f47f5471?auto=format&fit=crop&w=400&q=80"
+    name: "Dr. Maya Patel",
+    specialty: "Ophthalmologist",
+    rating: 5,
+    photo: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80",
+    availableDays: "Monday – Saturday",
+    offDay: "Sunday",
+    clinicHours: "8:00 AM – 4:00 PM",
+    breakTime: "12:00 PM – 1:00 PM",
   },
   {
-    "name": "Dr. Lisa Wong",
-    "specialty": "Psychiatrist",
-    "rating": 5,
-    "photo": "https://images.unsplash.com/photo-1594824388853-d0c2d4e5a7c1?auto=format&fit=crop&w=400&q=80"
+    name: "Dr. Daniel Kim",
+    specialty: "Gastroenterologist",
+    rating: 4,
+    photo: "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=800&q=80",
+    availableDays: "Monday – Saturday",
+    offDay: "Sunday",
+    clinicHours: "10:00 AM – 6:00 PM",
+    breakTime: "2:00 PM – 3:00 PM",
   },
   {
-    "name": "Dr. Rohan Singh",
-    "specialty": "ENT Specialist",
-    "rating": 4,
-    "photo": "https://images.unsplash.com/photo-1622902046580-2b47f47f5471?auto=format&fit=crop&w=400&q=80"
+    name: "Dr. Olivia Martin",
+    specialty: "Family Physician",
+    rating: 5,
+    photo: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80",
+    availableDays: "Monday – Saturday",
+    offDay: "Sunday",
+    clinicHours: "9:00 AM – 5:00 PM",
+    breakTime: "1:00 PM – 2:00 PM",
   },
   {
-    "name": "Dr. Lisa Wong",
-    "specialty": "Psychiatrist",
-    "rating": 5,
-    "photo": "https://images.unsplash.com/photo-1594824388853-d0c2d4e5a7c1?auto=format&fit=crop&w=400&q=80"
+    name: "Dr. Nora Kapoor",
+    specialty: "Radiologist",
+    rating: 5,
+    photo: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80",
+    availableDays: "Monday – Saturday",
+    offDay: "Sunday",
+    clinicHours: "8:30 AM – 4:30 PM",
+    breakTime: "12:30 PM – 1:30 PM",
   },
   {
-    "name": "Dr. Rohan Singh",
-    "specialty": "ENT Specialist",
-    "rating": 4,
-    "photo": "https://images.unsplash.com/photo-1622902046580-2b47f47f5471?auto=format&fit=crop&w=400&q=80"
+    name: "Dr. Peter Williams",
+    specialty: "Urologist",
+    rating: 4,
+    photo: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80",
+    availableDays: "Monday – Saturday",
+    offDay: "Sunday",
+    clinicHours: "9:00 AM – 5:00 PM",
+    breakTime: "1:00 PM – 2:00 PM",
   },
   {
-    "name": "Dr. Lisa Wong",
-    "specialty": "Psychiatrist",
-    "rating": 5,
-    "photo": "https://images.unsplash.com/photo-1594824388853-d0c2d4e5a7c1?auto=format&fit=crop&w=400&q=80"
+    name: "Dr. Fatima Ali",
+    specialty: "Endocrinologist",
+    rating: 5,
+    photo: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80",
+    availableDays: "Monday – Saturday",
+    offDay: "Sunday",
+    clinicHours: "10:00 AM – 6:00 PM",
+    breakTime: "2:00 PM – 3:00 PM",
   },
-  {
-    "name": "Dr. Rohan Singh",
-    "specialty": "ENT Specialist",
-    "rating": 4,
-    "photo": "https://images.unsplash.com/photo-1622902046580-2b47f47f5471?auto=format&fit=crop&w=400&q=80"
-  },
-  {
-    "name": "Dr. Lisa Wong",
-    "specialty": "Psychiatrist",
-    "rating": 5,
-    "photo": "https://images.unsplash.com/photo-1594824388853-d0c2d4e5a7c1?auto=format&fit=crop&w=400&q=80"
-  }
-]
+];
