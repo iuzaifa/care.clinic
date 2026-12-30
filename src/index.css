@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-blue-50: #f4f8fb;
-  --color-blue-100: #e7f1f7;
-  --color-blue-200: #cfe3ef;
-  --color-blue-300: #a9cde1;
-  --color-blue-400: #70a9cb;
-  --color-blue-500: #438fbd;
-  --color-blue-600: #2a7fba;
-  --color-blue-700: #246b9b;
-  --color-blue-800: #205879;
-  --color-blue-900: #1d455d;
+  --color-green-50: #eff6f2;
+  --color-green-100: #dcebe3;
+  --color-green-200: #bdd8c9;
+  --color-green-300: #91bba4;
+  --color-green-400: #5d987a;
+  --color-green-500: #3b8565;
+  --color-green-600: #2E7D5C;
+  --color-green-700: #25664B;
+  --color-green-800: #1e503b;
+  --color-green-900: #163b2b;
   --color-slate-50: #f8f8f8;
   --color-slate-100: #eeeeee;
   --color-slate-200: #dddddd;
@@ -48,7 +48,7 @@
 
 @layer components {
   .section-subtitle {
-    @apply text-blue-600 font-semibold uppercase tracking-wider text-sm;
+    @apply text-green-800 font-semibold uppercase tracking-wider text-sm;
   }
 
   .section-title {
@@ -56,13 +56,13 @@
   }
 
   .card-btn {
-    @apply inline-flex cursor-pointer items-center gap-2 px-4 py-2 rounded-md bg-blue-600 text-white font-medium transition-all duration-200 hover:bg-blue-700 hover:shadow-md active:scale-105;
+    @apply inline-flex cursor-pointer items-center gap-2 px-4 py-2 rounded-md bg-green-600 text-white font-medium transition-all duration-200 hover:bg-green-700 hover:shadow-md active:scale-105;
   }
 
   .card-outline-btn {
     @apply inline-flex cursor-pointer items-center gap-2 px-4 py-2 rounded-md
-    bg-transparent text-blue-700 font-medium border border-transparent
-    transition-all duration-200 hover:border-blue-700
+    bg-transparent text-green-900 font-medium border border-transparent
+    transition-all duration-200 hover:border-green-700
     active:scale-105;
   }
 }

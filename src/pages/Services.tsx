@@ -10,8 +10,10 @@ import { insurance } from "./data/insurance";
 import { serivcePageData } from "./data/servicepage";
 import { testimonialsData } from "./data/testimonialsData";
 import { whyChooseUsData } from "./data/whyChooseUsData";
+import { useNavigate } from "react-router-dom";
 
 const Services = () => {
+  const navigate = useNavigate();
   return (
     <>
       <Breadcrumb
@@ -23,7 +25,7 @@ const Services = () => {
 
       <ServicesGrid
         services={serivcePageData}
-        onServiceClick={(id) => console.log("Navigate to service:", id)}
+        onServiceClick={(id) => navigate(`/contact?service=${encodeURIComponent(id)}`)}
       />
 
       <ProcessSteps/>

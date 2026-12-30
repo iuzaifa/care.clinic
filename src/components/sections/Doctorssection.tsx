@@ -1,5 +1,7 @@
 import React from "react";
 import { FaStar, FaArrowRight, FaRegBookmark } from "react-icons/fa";
+import { Link } from "react-router-dom";
+import { useState } from "react";
 
 type Doctor = {
   name: string;
@@ -40,6 +42,7 @@ const DoctorsSection: React.FC<DoctorsProps> = ({
   onViewAllClick,
 }) => {
   const displayedDoctors = limit ? doctors.slice(0, limit) : doctors;
+  const [savedDoctors, setSavedDoctors] = useState<string[]>([]);
 
   return (
     <section className="bg-[#dddddd] px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
@@ -47,7 +50,7 @@ const DoctorsSection: React.FC<DoctorsProps> = ({
         {/* Header */}
         <div className="flex flex-wrap items-end justify-between gap-4 mb-10">
           <div>
-            <span className="inline-block text-[13px] font-bold tracking-[0.16em] uppercase text-[#246b9b] mb-3">
+            <span className="inline-block text-[13px] font-bold tracking-[0.16em] uppercase text-green-600 mb-3">
               {badgeText}
             </span>
             <h2 className="text-[28px] sm:text-[32px] font-extrabold leading-tight text-slate-900">
@@ -61,13 +64,13 @@ const DoctorsSection: React.FC<DoctorsProps> = ({
           </div>
 
           {showViewAll && (
-  <button
-    type="button"
+  <Link
+    to="/doctors"
     onClick={onViewAllClick}
-    className="inline-flex items-center gap-2 text-[#2a7fba] font-semibold text-[14px] hover:text-[#246b9b] transition-colors duration-200"
+    className="inline-flex items-center gap-2 text-green-600 font-semibold text-[14px] hover:text-green-600 transition-colors duration-200"
   >
     {!hideViewAllText && (<>View All Doctors <FaArrowRight className="text-[12px]" /></>)} 
-  </button>
+  </Link>
 )}
         </div>
 
@@ -91,7 +94,7 @@ const DoctorsSection: React.FC<DoctorsProps> = ({
                 <h3 className="text-[15px] font-bold text-slate-900 mb-1">
                   {doc.name}
                 </h3>
-                <p className="text-[13px] text-[#2a7fba] font-medium mb-3">
+                <p className="text-[13px] text-green-600 font-medium mb-3">
                   {doc.specialty}
                 </p>
                 <div className="flex items-center justify-between">
@@ -102,8 +105,10 @@ const DoctorsSection: React.FC<DoctorsProps> = ({
                   </div>
                   <button
                     type="button"
+                    aria-pressed={savedDoctors.includes(doc.name)}
                     aria-label="Save doctor"
-                    className="text-slate-300 hover:text-[#2a7fba] text-[14px] transition-colors duration-200"
+                    onClick={() => setSavedDoctors((saved) => saved.includes(doc.name) ? saved.filter((name) => name !== doc.name) : [...saved, doc.name])}
+                    className={`${savedDoctors.includes(doc.name) ? "text-green-600" : "text-slate-300"} hover:text-green-600 text-[14px] transition-colors duration-200`}
                   >
                     <FaRegBookmark />
                   </button>

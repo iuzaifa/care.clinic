@@ -31,8 +31,8 @@
 //     <section className="bg-[#ffffff] px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20 sm:py-24">
 //       <div className="max-w-[1320px] mx-auto">
 //         <div className="text-center mb-14 max-w-[560px] mx-auto">
-//           <span className="inline-flex items-center gap-2 text-[12px] font-bold tracking-[0.18em] uppercase text-[#2a7fba] mb-4 px-4 py-1.5 rounded-full bg-white border border-[#dddddd]">
-//             <span className="w-1.5 h-1.5 rounded-full bg-[#2a7fba]" />
+//           <span className="inline-flex items-center gap-2 text-[12px] font-bold tracking-[0.18em] uppercase text-green-600 mb-4 px-4 py-1.5 rounded-full bg-white border border-[#dddddd]">
+//             <span className="w-1.5 h-1.5 rounded-full bg-[#2E7D5C]" />
 //             {badgeText}
 //           </span>
 //           <h2 className="text-[30px] sm:text-[36px] font-extrabold leading-tight text-slate-900 mb-4">

@@ -15,22 +15,22 @@ type ContactItem = {
 const linksData: NavItem[] = [
   {
     title: "FAQs",
-    href: "#",
+    href: "/contact?subject=General%20Inquiry",
     icon: icons.chevronRight,
   },
   {
     title: "Blog",
-    href: "#",
+    href: "/blog",
     icon: icons.chevronRight,
   },
   {
     title: "Weekly timetable",
-    href: "#",
+    href: "/contact?subject=Weekly%20Schedule",
     icon: icons.chevronRight,
   },
   {
     title: "Terms & Conditions",
-    href: "#",
+    href: "/contact?subject=Terms%20%26%20Conditions",
     icon: icons.chevronRight,
   },
 ];
@@ -38,22 +38,22 @@ const linksData: NavItem[] = [
 const departmentsData: NavItem[] = [
   {
     title: "Cardiology",
-    href: "#",
+    href: "/service?department=Cardiology",
     icon: icons.chevronRight,
   },
   {
     title: "Migraine Treatment",
-    href: "#",
+    href: "/service?department=Migraine%20Treatment",
     icon: icons.chevronRight,
   },
   {
     title: "General Consultation",
-    href: "#",
+    href: "/service?department=General%20Consultation",
     icon: icons.chevronRight,
   },
   {
     title: "Injection Therapy",
-    href: "#",
+    href: "/service?department=Injection%20Therapy",
     icon: icons.chevronRight,
   },
 ];
@@ -65,7 +65,7 @@ const contactsData: ContactItem[] = [
   },
   {
     title: "Email",
-    value: ["info@example.com"],
+    value: ["info@careclinic.com"],
   },
   {
     title: "Address",

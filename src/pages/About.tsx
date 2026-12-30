@@ -45,6 +45,7 @@ const About = () => {
         imageAlt={whyChooseUsData.imageAlt}
         points={whyChooseUsData.points}
         reverse
+        buttonHref="/service"
       />
 
       <DoctorsSection doctors={doctorsData} limit={4} />

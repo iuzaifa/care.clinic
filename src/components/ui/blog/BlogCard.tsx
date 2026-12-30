@@ -20,10 +20,7 @@ type BlogCardProps = {
 
 const BlogCard: React.FC<BlogCardProps> = ({ post, onClick }) => {
   return (
-    <article
-      onClick={() => onClick?.(post.id)}
-      className="group cursor-pointer bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-[0_10px_30px_rgba(30,58,138,0.06)] hover:shadow-[0_25px_50px_-15px_rgba(30,58,138,0.18)] hover:-translate-y-1.5 transition-all duration-300"
-    >
+    <article className="group bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-[0_10px_30px_rgba(30,58,138,0.06)] hover:shadow-[0_25px_50px_-15px_rgba(30,58,138,0.18)] hover:-translate-y-1.5 transition-all duration-300">
       <div className="relative aspect-[4/2.6] overflow-hidden">
         <img
           src={post.image}
@@ -32,7 +29,7 @@ const BlogCard: React.FC<BlogCardProps> = ({ post, onClick }) => {
           decoding="async"
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
         />
-        <span className="absolute top-4 left-4 text-[11px] font-bold uppercase tracking-wide px-3 py-1.5 rounded-full bg-white/95 text-[#2a7fba] backdrop-blur-sm">
+        <span className="absolute top-4 left-4 text-[11px] font-bold uppercase tracking-wide px-3 py-1.5 rounded-full bg-white/95 text-[#2E7D5C] backdrop-blur-sm">
           {post.category}
         </span>
       </div>
@@ -46,10 +43,9 @@ const BlogCard: React.FC<BlogCardProps> = ({ post, onClick }) => {
           </span>
         </div>
 
-        <h3 className="text-[17px] font-bold text-slate-900 leading-snug mb-3 group-hover:text-[#2a7fba] transition-colors duration-200 line-clamp-2">
+        <h3 className="text-[17px] font-bold text-slate-900 leading-snug mb-3 group-hover:text-[#2E7D5C] transition-colors duration-200 line-clamp-2">
           {post.title}
         </h3>
-
         <p className="text-[13.5px] leading-relaxed text-slate-500 mb-5 line-clamp-2">
           {post.excerpt}
         </p>
@@ -67,9 +63,9 @@ const BlogCard: React.FC<BlogCardProps> = ({ post, onClick }) => {
               {post.author}
             </span>
           </div>
-          <span className="inline-flex w-8 h-8 items-center justify-center rounded-full bg-[#dddddd] text-[#2a7fba] text-[12px] group-hover:bg-[#2a7fba] group-hover:text-white transition-colors duration-300">
-            <FaArrowRight />
-          </span>
+          <button type="button" onClick={() => onClick?.(post.id)} aria-label={`Read ${post.title}`} className="inline-flex h-10 items-center gap-2 rounded-full bg-[#dddddd] px-3 text-[12px] font-semibold text-[#2E7D5C] transition-colors duration-300 hover:bg-[#2E7D5C] hover:text-white">
+            Read <FaArrowRight />
+          </button>
         </div>
       </div>
     </article>

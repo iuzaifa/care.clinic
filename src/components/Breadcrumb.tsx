@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { NavLink } from "react-router-dom";
 import { FaChevronRight, FaSearch } from "react-icons/fa";
 
@@ -24,9 +24,15 @@ const Breadcrumb: React.FC<BreadcrumbProps> = ({
   onSearch,
 }) => {
   const resolvedCurrentPage = currentPage ?? title;
+  const [query, setQuery] = useState("");
+
+  const submitSearch = (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    onSearch?.(query.trim());
+  };
 
   return (
-    <section className="relative overflow-hidden border-b-2 border-blue-900/5 bg-slate-100">
+    <section className="relative overflow-hidden border-b-2 border-green-900/5 bg-slate-100">
       <div className="relative mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8 lg:py-14">
         <div className="grid grid-cols-1 items-center gap-7 sm:gap-10 lg:grid-cols-2">
           {/* Left: Text Content */}
@@ -35,7 +41,7 @@ const Breadcrumb: React.FC<BreadcrumbProps> = ({
             <div className="mb-4 flex flex-wrap items-center gap-2 text-[13px] font-medium sm:mb-5">
               <NavLink
                 to="/"
-                className="text-[#2a7fba] hover:text-[#246b9b] transition-colors duration-200"
+                className="text-green-600 hover:text-green-600 transition-colors duration-200"
               >
                 Home
               </NavLink>
@@ -54,21 +60,22 @@ const Breadcrumb: React.FC<BreadcrumbProps> = ({
             )}
 
             {showSearch && (
-              <div className="flex items-center max-w-[420px] rounded-full bg-white border border-slate-200 shadow-[0_10px_30px_rgba(30,58,138,0.08)] overflow-hidden">
+              <form onSubmit={submitSearch} className="flex w-full max-w-[420px] items-center overflow-hidden rounded-full border border-slate-200 bg-white shadow-[0_10px_30px_rgba(30,58,138,0.08)]">
                 <input
                   type="text"
+                  value={query}
                   placeholder={searchPlaceholder}
-                  onChange={(e) => onSearch?.(e.target.value)}
-                  className="flex-1 py-3.5 px-6 text-[13.5px] outline-none bg-transparent"
+                  onChange={(e) => setQuery(e.target.value)}
+                  className="min-w-0 flex-1 bg-transparent px-4 py-3.5 text-[13.5px] outline-none sm:px-6"
                 />
                 <button
-                  type="button"
+                  type="submit"
                   aria-label="Search"
-                  className="flex items-center justify-center w-12 h-12 m-1 rounded-full bg-[#2a7fba] hover:bg-[#246b9b] text-white transition-colors duration-200 flex-shrink-0"
+                  className="flex items-center justify-center w-12 h-12 m-1 rounded-full bg-[#2E7D5C] hover:bg-[#25664B] text-white transition-colors duration-200 flex-shrink-0"
                 >
                   <FaSearch className="text-[14px]" />
                 </button>
-              </div>
+              </form>
             )}
           </div>
 

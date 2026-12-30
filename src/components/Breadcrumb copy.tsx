@@ -42,7 +42,7 @@ const Breadcrumb = ({ title, subtitle, imageSrc, navigationPath = "", btnText = 
         {btnText && (
           <button 
             onClick={() => handleNavigate(navigationPath)}
-            className="px-6 py-3 bg-blue-600 text-white cursor-pointer font-semibold rounded-xl shadow-lg hover:bg-blue-700 active:scale-95 transition-all duration-200 text-sm sm:text-base"
+            className="px-6 py-3 bg-green-600 text-white cursor-pointer font-semibold rounded-xl shadow-lg hover:bg-green-700 active:scale-95 transition-all duration-200 text-sm sm:text-base"
           >
             {btnText}
           </button>

@@ -1,5 +1,8 @@
 import bgImage from "../../assets/images/hero.jpg";
 import type { IconType } from "react-icons";
+import { Link } from "react-router-dom";
+import { useState } from "react";
+import AppointmentModal from "../AppointmentModal";
 
 
 type Feature = {
@@ -20,6 +23,8 @@ type HeroSectionProps = {
 
 
 const HeroSection = ({ badge, title, highlight, description, primaryBtnText, secondaryBtnText, features,} : HeroSectionProps) => {
+  const [appointmentOpen, setAppointmentOpen] = useState(false);
+
   return (
     <section
       className="relative overflow-hidden bg-cover bg-center"
@@ -33,14 +38,14 @@ const HeroSection = ({ badge, title, highlight, description, primaryBtnText, sec
 
           {/* Left Content */}
           <div className="w-full lg:w-1/2">
-            <p className="mb-3 text-xs font-semibold uppercase tracking-[4px] text-blue-600 sm:text-sm">
+            <p className="mb-3 text-xs font-semibold uppercase tracking-[4px] text-green-800 sm:text-sm">
               {badge}
             </p>
 
             <h1 className="text-[clamp(2.25rem,8vw,3rem)] font-bold leading-[1.08] text-slate-900 sm:text-5xl lg:text-6xl">
               {title}
               <br className="hidden sm:block" />
-              <span className="text-blue-600">{highlight}</span>
+              <span className="text-green-800">{highlight}</span>
             </h1>
 
             <p className="mt-6 max-w-lg text-base leading-8 text-gray-700 sm:text-lg">
@@ -49,13 +54,13 @@ const HeroSection = ({ badge, title, highlight, description, primaryBtnText, sec
 
             {/* Buttons */}
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
-              <button className="w-full rounded-full bg-blue-600 px-6 py-3.5 font-semibold text-white hover:bg-blue-700 sm:w-auto sm:px-8 sm:py-4">
+              <button type="button" onClick={() => setAppointmentOpen(true)} className="w-full rounded-full bg-green-600 px-6 py-3.5 text-center font-semibold text-white hover:bg-green-700 sm:w-auto sm:px-8 sm:py-4">
                 {primaryBtnText}
               </button>
 
-              <button className="w-full rounded-full border border-blue-600 px-6 py-3.5 font-semibold text-blue-600 hover:bg-blue-50 sm:w-auto sm:px-8 sm:py-4">
+              <Link to="/about" className="w-full rounded-full border border-green-600 px-6 py-3.5 text-center font-semibold text-green-800 hover:bg-green-50 sm:w-auto sm:px-8 sm:py-4">
                 {secondaryBtnText}
-              </button>
+              </Link>
             </div>
 
             {/* Features */}
@@ -72,52 +77,17 @@ const HeroSection = ({ badge, title, highlight, description, primaryBtnText, sec
           </div>
 
           {/* Right Form */}
-          <div className="w-full max-w-md self-center rounded-2xl bg-white p-5 shadow-2xl sm:p-8 lg:w-[420px] lg:self-auto">
-            <h2 className="mb-6 text-2xl font-bold text-slate-900">
-              Book Appointment
-            </h2>
-
-            <form className="space-y-4">
-              <input
-                type="text"
-                placeholder="Your Name"
-                className="w-full rounded-lg border border-slate-200 p-3 focus:border-blue-500 focus:outline-none"
-              />
-
-              <input
-                type="tel"
-                placeholder="Phone Number"
-                className="w-full rounded-lg border border-slate-200 p-3 focus:border-blue-500 focus:outline-none"
-              />
-
-              <select className="w-full rounded-lg border border-slate-200 p-3">
-                <option>Select Department</option>
-              </select>
-
-              <select className="w-full rounded-lg border border-slate-200 p-3">
-                <option>Select Doctor</option>
-              </select>
-
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                <input
-                  type="date"
-                  className="rounded-lg border border-slate-200 p-3"
-                />
-
-                <input
-                  type="time"
-                  className="rounded-lg border border-slate-200 p-3"
-                />
-              </div>
-
-              <button className="w-full rounded-lg bg-blue-600 py-3 font-semibold text-white hover:bg-blue-700">
-                Book Now
-              </button>
-            </form>
+          <div className="w-full max-w-md self-center rounded-2xl bg-white p-6 shadow-2xl sm:p-8 lg:w-[420px] lg:self-auto">
+            <h2 className="text-2xl font-bold text-slate-900">Care when you need it</h2>
+            <p className="mt-3 leading-7 text-slate-600">Choose a department and doctor, then send an appointment request through your email app.</p>
+            <button type="button" onClick={() => setAppointmentOpen(true)} className="mt-6 w-full rounded-lg bg-green-600 py-3 font-semibold text-white transition hover:bg-green-700">
+              Book an Appointment
+            </button>
           </div>
 
         </div>
       </div>
+      <AppointmentModal open={appointmentOpen} onClose={() => setAppointmentOpen(false)} />
     </section>
   );
 };

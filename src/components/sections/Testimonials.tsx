@@ -58,7 +58,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({
       <div className="max-w-[1000px] mx-auto">
         <div className="flex flex-wrap items-end justify-between gap-4 mb-10">
           <div>
-            <span className="inline-block text-[13px] font-bold tracking-[0.16em] uppercase text-[#246b9b] mb-3">
+            <span className="inline-block text-[13px] font-bold tracking-[0.16em] uppercase text-green-600 mb-3">
               {badgeText}
             </span>
             <h2 className="text-[28px] sm:text-[32px] font-extrabold leading-tight text-slate-900">
@@ -72,7 +72,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({
                 type="button"
                 onClick={goPrev}
                 aria-label="Previous testimonial"
-                className="w-10 h-10 rounded-full border border-[#dddddd] hover:border-[#2a7fba] text-slate-600 hover:text-[#2a7fba] flex items-center justify-center transition-colors duration-200"
+                className="w-10 h-10 rounded-full border border-[#dddddd] hover:border-[#2E7D5C] text-slate-600 hover:text-green-600 flex items-center justify-center transition-colors duration-200"
               >
                 <FaArrowLeft className="text-[13px]" />
               </button>
@@ -80,7 +80,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({
                 type="button"
                 onClick={goNext}
                 aria-label="Next testimonial"
-                className="w-10 h-10 rounded-full border border-[#dddddd] hover:border-[#2a7fba] text-slate-600 hover:text-[#2a7fba] flex items-center justify-center transition-colors duration-200"
+                className="w-10 h-10 rounded-full border border-[#dddddd] hover:border-[#2E7D5C] text-slate-600 hover:text-green-600 flex items-center justify-center transition-colors duration-200"
               >
                 <FaArrowRight className="text-[13px]" />
               </button>
@@ -88,7 +88,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({
           )}
         </div>
 
-        <div className="bg-[#ffffff] rounded-2xl p-8 sm:p-10 border border-blue-200">
+        <div className="bg-[#ffffff] rounded-2xl p-8 sm:p-10 border border-green-200">
           <span className="text-[#dddddd] text-[28px] block mb-4">
             <FaQuoteLeft />
           </span>
@@ -127,7 +127,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({
                 onClick={() => setIndex(i)}
                 aria-label={`Go to testimonial ${i + 1}`}
                 className={`h-2 rounded-full transition-all duration-200 ${
-                  i === index ? "w-6 bg-[#2a7fba]" : "w-2 bg-[#dddddd]"
+                  i === index ? "w-6 bg-[#2E7D5C]" : "w-2 bg-[#dddddd]"
                 }`}
               />
             ))}

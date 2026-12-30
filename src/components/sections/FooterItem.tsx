@@ -10,7 +10,7 @@ const FooterItem = ({ title, children, className }: Props) => {
   return (
     <>
       <div className={`space-y-2  pr-4 ${className ?? ""}`}>
-        <h3 className={`font-bold text-blue-700 text-xl`}>{title}</h3>
+        <h3 className={`font-bold text-green-900 text-xl`}>{title}</h3>
         <div className="text-sm text-gray-600 space-y-1">{children}</div>
       </div>
     </>

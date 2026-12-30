@@ -46,8 +46,8 @@ const FaqSection: React.FC<FaqSectionProps> = ({
     <section className="bg-[#ffffff] px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
       <div className="max-w-[820px] mx-auto">
         <div className="text-center mb-12">
-          <span className="inline-flex items-center gap-2 text-[12px] font-bold tracking-[0.18em] uppercase text-[#2a7fba] mb-4 px-4 py-1.5 rounded-full bg-white border border-[#dddddd]">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#2a7fba]" />
+          <span className="inline-flex items-center gap-2 text-[12px] font-bold tracking-[0.18em] uppercase text-green-600 mb-4 px-4 py-1.5 rounded-full bg-white border border-[#dddddd]">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#2E7D5C]" />
             {badgeText}
           </span>
           <h2 className="text-[28px] sm:text-[32px] font-extrabold leading-tight text-slate-900">
@@ -72,7 +72,7 @@ const FaqSection: React.FC<FaqSectionProps> = ({
                     {faq.question}
                   </span>
                   <FaChevronDown
-                    className={`text-[#2a7fba] text-[13px] flex-shrink-0 transition-transform duration-300 ${
+                    className={`text-green-600 text-[13px] flex-shrink-0 transition-transform duration-300 ${
                       isOpen ? "rotate-180" : ""
                     }`}
                   />

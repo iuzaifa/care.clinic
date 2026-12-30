@@ -12,7 +12,7 @@ const Doctors = () => {
         imageSrc="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=2070" // Replace with your local asset or image path
 
       />
-      <DoctorsSection doctors={doctorsData} hideViewAllText={true}  />
+      <DoctorsSection doctors={doctorsData} showViewAll={false} />
 
       <CtaSection/>
     </>

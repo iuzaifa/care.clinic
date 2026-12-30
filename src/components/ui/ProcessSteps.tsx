@@ -45,8 +45,8 @@ const ProcessSteps: React.FC<ProcessStepsProps> = ({
     <section className="bg-white px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-24">
       <div className="max-w-[1320px] mx-auto">
         <div className="text-center mb-16 max-w-[560px] mx-auto">
-          <span className="inline-flex items-center gap-2 text-[12px] font-bold tracking-[0.18em] uppercase text-[#2a7fba] mb-4 px-4 py-1.5 rounded-full bg-[#dddddd] border border-[#dddddd]">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#2a7fba]" />
+          <span className="inline-flex items-center gap-2 text-[12px] font-bold tracking-[0.18em] uppercase text-green-600 mb-4 px-4 py-1.5 rounded-full bg-[#dddddd] border border-[#dddddd]">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#2E7D5C]" />
             {badgeText}
           </span>
           <h2 className="text-[30px] sm:text-[36px] font-extrabold leading-tight text-slate-900">
@@ -56,15 +56,15 @@ const ProcessSteps: React.FC<ProcessStepsProps> = ({
 
         <div className="relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-6">
           {/* Connector line - desktop only */}
-          <div className="hidden lg:block absolute top-9 left-[12%] right-[12%] h-[2px] bg-gradient-to-r from-[#dddddd] via-[#2a7fba]/30 to-[#dddddd]" />
+          <div className="hidden lg:block absolute top-9 left-[12%] right-[12%] h-[2px] bg-gradient-to-r from-[#dddddd] via-[#2E7D5C]/30 to-[#dddddd]" />
 
           {steps.map((step, i) => (
             <div key={step.title} className="relative text-center">
               <div className="relative w-[72px] h-[72px] mx-auto mb-6">
-                <div className="absolute inset-0 rounded-full bg-gradient-to-br from-[#2a7fba] to-[#246b9b] flex items-center justify-center text-white text-[26px] shadow-[0_10px_25px_rgba(30,58,138,0.3)]">
+                <div className="absolute inset-0 rounded-full bg-gradient-to-br from-[#2E7D5C] to-[#25664B] flex items-center justify-center text-white text-[26px] shadow-[0_10px_25px_rgba(30,58,138,0.3)]">
                   {step.icon}
                 </div>
-                <span className="absolute -top-1 -right-1 w-6 h-6 rounded-full bg-white border-2 border-[#2a7fba] text-[#2a7fba] text-[11px] font-bold flex items-center justify-center">
+                <span className="absolute -top-1 -right-1 w-6 h-6 rounded-full bg-white border-2 border-[#2E7D5C] text-green-600 text-[11px] font-bold flex items-center justify-center">
                   {i + 1}
                 </span>
               </div>

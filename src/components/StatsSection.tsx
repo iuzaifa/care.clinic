@@ -18,7 +18,7 @@ const StatsSection: React.FC<StatsSectionProps> = ({
   stats,
 }) => {
   return (
-    <section className="relative px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20 overflow-hidden bg-gradient-to-br from-[#246b9b] via-[#2a7fba] to-[#246b9b]">
+    <section className="relative px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20 overflow-hidden bg-gradient-to-br from-green-900 via-green-800 to-green-900">
       {/* Decorative glow blobs */}
       <div className="pointer-events-none absolute -top-24 -right-24 w-[380px] h-[380px] rounded-full bg-white/10 blur-3xl" />
       <div className="pointer-events-none absolute -bottom-32 -left-24 w-[420px] h-[420px] rounded-full bg-[#dddddd]/10 blur-3xl" />

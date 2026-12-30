@@ -47,7 +47,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ service, onClick }) => {
         <div className="absolute inset-0 bg-gradient-to-t from-slate-900/50 to-transparent" />
 
         {/* Icon badge */}
-        <div className="absolute -bottom-6 left-6 w-14 h-14 rounded-2xl bg-gradient-to-br from-[#2a7fba] to-[#246b9b] flex items-center justify-center text-white text-[22px] shadow-lg">
+        <div className="absolute -bottom-6 left-6 w-14 h-14 rounded-2xl bg-gradient-to-br from-[#2E7D5C] to-[#25664B] flex items-center justify-center text-slate-900 text-[22px] shadow-lg">
           {iconMap[service.icon] ?? <FaHeartbeat />}
         </div>
       </div>
@@ -58,7 +58,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ service, onClick }) => {
           <h3 className="text-[18px] font-bold text-slate-900">
             {service.title}
           </h3>
-          <span className="flex-shrink-0 text-[12px] font-semibold text-[#2a7fba] bg-[#dddddd] px-3 py-1 rounded-full">
+          <span className="flex-shrink-0 text-[12px] font-semibold text-green-600 bg-[#dddddd] px-3 py-1 rounded-full">
             {service.price}
           </span>
         </div>
@@ -73,7 +73,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ service, onClick }) => {
               key={feature}
               className="flex items-center gap-2.5 text-[13px] text-slate-600"
             >
-              <FaCheckCircle className="text-[#2a7fba] text-[13px] flex-shrink-0" />
+              <FaCheckCircle className="text-green-600 text-[13px] flex-shrink-0" />
               {feature}
             </li>
           ))}
@@ -82,7 +82,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ service, onClick }) => {
         <button
           type="button"
           onClick={() => onClick?.(service.id)}
-          className="w-full flex items-center justify-center gap-2 rounded-full border border-[#dddddd] group-hover:border-[#2a7fba] group-hover:bg-[#2a7fba] text-slate-700 group-hover:text-white font-semibold text-[13.5px] py-3.5 transition-all duration-300"
+          className="w-full flex items-center justify-center gap-2 rounded-full border border-[#dddddd] group-hover:border-[#2E7D5C] group-hover:bg-[#2E7D5C] text-slate-700 group-hover:text-white font-semibold text-[13.5px] py-3.5 transition-all duration-300"
         >
           Learn More <FaArrowRight className="text-[11px]" />
         </button>
