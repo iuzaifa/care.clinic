@@ -42,7 +42,7 @@ const DoctorsSection: React.FC<DoctorsProps> = ({
   const displayedDoctors = limit ? doctors.slice(0, limit) : doctors;
 
   return (
-    <section className="bg-[#dddddd] px-[5vw] py-20">
+    <section className="bg-[#dddddd] px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
       <div className="max-w-[1320px] mx-auto">
         {/* Header */}
         <div className="flex flex-wrap items-end justify-between gap-4 mb-10">

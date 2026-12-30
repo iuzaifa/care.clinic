@@ -28,8 +28,8 @@ const HeroSection = ({ badge, title, highlight, description, primaryBtnText, sec
       {/* Overlay */}
       <div className="absolute inset-0 bg-white/70"></div>
 
-      <div className="relative z-10 mx-auto max-w-7xl px-5 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="flex flex-col items-center gap-12 lg:flex-row lg:justify-between">
+      <div className="relative z-10 mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-16 lg:px-8 lg:py-24">
+        <div className="flex flex-col items-stretch gap-8 sm:gap-12 lg:flex-row lg:items-center lg:justify-between">
 
           {/* Left Content */}
           <div className="w-full lg:w-1/2">
@@ -37,9 +37,9 @@ const HeroSection = ({ badge, title, highlight, description, primaryBtnText, sec
               {badge}
             </p>
 
-            <h1 className="text-4xl font-bold leading-tight text-slate-900 sm:text-5xl lg:text-6xl">
+            <h1 className="text-[clamp(2.25rem,8vw,3rem)] font-bold leading-[1.08] text-slate-900 sm:text-5xl lg:text-6xl">
               {title}
-              <br />
+              <br className="hidden sm:block" />
               <span className="text-blue-600">{highlight}</span>
             </h1>
 
@@ -48,18 +48,18 @@ const HeroSection = ({ badge, title, highlight, description, primaryBtnText, sec
             </p>
 
             {/* Buttons */}
-            <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-              <button className="rounded-full bg-blue-600 px-8 py-4 font-semibold text-white hover:bg-blue-700">
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
+              <button className="w-full rounded-full bg-blue-600 px-6 py-3.5 font-semibold text-white hover:bg-blue-700 sm:w-auto sm:px-8 sm:py-4">
                 {primaryBtnText}
               </button>
 
-              <button className="rounded-full border border-blue-600 px-8 py-4 font-semibold text-blue-600 hover:bg-blue-50">
+              <button className="w-full rounded-full border border-blue-600 px-6 py-3.5 font-semibold text-blue-600 hover:bg-blue-50 sm:w-auto sm:px-8 sm:py-4">
                 {secondaryBtnText}
               </button>
             </div>
 
             {/* Features */}
-            <div className="mt-12 grid grid-cols-2 gap-6 sm:grid-cols-4">
+            <div className="mt-9 grid grid-cols-2 gap-x-4 gap-y-5 sm:mt-12 sm:grid-cols-4 sm:gap-6">
               {features.map((feature, index) => (
                 <div key={index}>
                   <h3 className="font-semibold">{feature.title}</h3>
@@ -72,7 +72,7 @@ const HeroSection = ({ badge, title, highlight, description, primaryBtnText, sec
           </div>
 
           {/* Right Form */}
-          <div className="w-full max-w-md rounded-2xl bg-white p-6 shadow-2xl sm:p-8 lg:w-[420px]">
+          <div className="w-full max-w-md self-center rounded-2xl bg-white p-5 shadow-2xl sm:p-8 lg:w-[420px] lg:self-auto">
             <h2 className="mb-6 text-2xl font-bold text-slate-900">
               Book Appointment
             </h2>

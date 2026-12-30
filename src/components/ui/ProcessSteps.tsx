@@ -42,7 +42,7 @@ const ProcessSteps: React.FC<ProcessStepsProps> = ({
   steps = defaultSteps,
 }) => {
   return (
-    <section className="bg-white px-[5vw] py-20 sm:py-24">
+    <section className="bg-white px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-24">
       <div className="max-w-[1320px] mx-auto">
         <div className="text-center mb-16 max-w-[560px] mx-auto">
           <span className="inline-flex items-center gap-2 text-[12px] font-bold tracking-[0.18em] uppercase text-[#2a7fba] mb-4 px-4 py-1.5 rounded-full bg-[#dddddd] border border-[#dddddd]">

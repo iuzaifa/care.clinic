@@ -29,8 +29,8 @@ const AboutStory: React.FC<AboutStoryProps> = ({
   onButtonClick,
 }) => {
   return (
-    <section className="bg-white px-[5vw] py-20">
-      <div className="max-w-[1320px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+    <section className="bg-white px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+      <div className="mx-auto grid max-w-[1320px] grid-cols-1 items-center gap-8 sm:gap-10 lg:grid-cols-2 lg:gap-12">
         <div className="rounded-2xl overflow-hidden aspect-[4/3.4]">
           <img
             src={image}

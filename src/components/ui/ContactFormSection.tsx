@@ -27,8 +27,8 @@ const ContactFormSection: React.FC<ContactFormSectionProps> = ({
   };
 
   return (
-    <section className="bg-white px-[5vw] py-20">
-      <div className="max-w-[1320px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+    <section className="bg-white px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+      <div className="mx-auto grid max-w-[1320px] grid-cols-1 items-start gap-8 sm:gap-10 lg:grid-cols-2 lg:gap-12">
         {/* Left: Form */}
         <div>
           <span className="inline-flex items-center gap-2 text-[12px] font-bold tracking-[0.18em] uppercase text-[#2a7fba] mb-4 px-4 py-1.5 rounded-full bg-[#dddddd] border border-[#dddddd]">
@@ -116,12 +116,11 @@ const ContactFormSection: React.FC<ContactFormSectionProps> = ({
         </div>
 
         {/* Right: Map */}
-        <div className="rounded-3xl overflow-hidden shadow-[0_20px_50px_-15px_rgba(30,58,138,0.15)] h-full min-h-[420px]">
+        <div className="min-h-[300px] overflow-hidden rounded-2xl shadow-[0_20px_50px_-15px_rgba(30,58,138,0.15)] sm:min-h-[360px] sm:rounded-3xl lg:min-h-[420px]">
           <iframe
             src={mapEmbedUrl}
             width="100%"
-            height="100%"
-            style={{ border: 0, minHeight: "420px" }}
+            className="h-[300px] w-full border-0 sm:h-[360px] lg:h-[420px]"
             allowFullScreen
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"

@@ -33,7 +33,7 @@ const Home = () => {
         ]}
       />
 
-      <HowItWorks badge={howItWorksData.badge} title={howItWorksData.title} steps={howItWorksData.steps}/>;
+      <HowItWorks badge={howItWorksData.badge} title={howItWorksData.title} steps={howItWorksData.steps}/>
 
       {/* <DoctorsSection /> */}
       <DoctorsSection doctors={doctorsData} limit={4} />

@@ -32,8 +32,8 @@ const iconMap: Record<string, React.ReactNode> = {
 const columnClasses: Record<number, string> = {
   2: "lg:grid-cols-2",
   3: "lg:grid-cols-3",
-  4: "lg:grid-cols-4",
-  5: "lg:grid-cols-5",
+  4: "xl:grid-cols-4",
+  5: "xl:grid-cols-5",
 };
 
 const ServicesSection: React.FC<ServicesSectionProps> = ({
@@ -56,8 +56,8 @@ const ServicesSection: React.FC<ServicesSectionProps> = ({
   const displayedServices = limit ? services.slice(0, limit) : services;
 
   return (
-    <section className="bg-white px-[5vw] py-20">
-      <div className="max-w-[1320px] mx-auto grid grid-cols-1 lg:grid-cols-[0.8fr_2fr] gap-10 items-start">
+    <section className="bg-white px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+      <div className="mx-auto grid max-w-[1320px] grid-cols-1 items-start gap-8 sm:gap-10 lg:grid-cols-[0.8fr_2fr]">
         <div>
           <span className="inline-block text-[13px] font-bold tracking-[0.16em] uppercase text-[#246b9b] mb-3">
             {badgeText}
@@ -80,7 +80,7 @@ const ServicesSection: React.FC<ServicesSectionProps> = ({
         </div>
 
         <div
-          className={`grid grid-cols-2 sm:grid-cols-3 ${columnClasses[columns]} gap-5`}
+          className={`grid grid-cols-1 min-[420px]:grid-cols-2 ${columnClasses[columns]} gap-4 sm:gap-5`}
         >
           {displayedServices.map((s) => (
             <div

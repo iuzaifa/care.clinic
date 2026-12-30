@@ -54,7 +54,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({
   const current = displayedTestimonials[index];
 
   return (
-    <section className="bg-white px-[5vw] py-20 ">
+    <section className="bg-white px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20 ">
       <div className="max-w-[1000px] mx-auto">
         <div className="flex flex-wrap items-end justify-between gap-4 mb-10">
           <div>

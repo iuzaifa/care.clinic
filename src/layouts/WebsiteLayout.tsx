@@ -6,7 +6,7 @@ const WebsiteLayout = () => {
   return (
     <>
       <Header />
-      <main className="pt-16">
+      <main className="pt-[68px] sm:pt-[76px]">
         <Outlet /> 
       </main>
       <Footer />

@@ -2,7 +2,7 @@ import Paragraph from "./ui/Paragraph";
 
 export const TimeSheet = () => {
   return (
-    <div className="max-w-5xl mx-4 sm:mx-6 lg:mx-auto border border-slate-200 bg-white  rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-3">
+    <div className="mx-4 grid max-w-5xl grid-cols-1 overflow-hidden rounded-2xl border border-slate-200 bg-white sm:mx-6 lg:mx-auto lg:grid-cols-3">
       {/* Left Section: Time Sheet (Takes 2 columns on large screens) */}
       <div className="p-6 sm:p-10 lg:col-span-2 flex flex-col justify-between">
         <div>

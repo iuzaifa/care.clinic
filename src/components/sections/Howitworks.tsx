@@ -20,7 +20,7 @@ const HowItWorks: React.FC<HowItWorksProps> = ({
   steps,
 }) => {
   return (
-    <section className="bg-white px-[5vw] py-20">
+    <section className="bg-white px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
       <div className="mx-auto max-w-[1320px] text-center">
         <span className="mb-3 inline-block text-[13px] font-bold uppercase tracking-[0.16em] text-[#246b9b]">
           {badge}

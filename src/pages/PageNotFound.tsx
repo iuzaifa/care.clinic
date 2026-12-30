@@ -43,7 +43,7 @@ const NotFound = () => {
 
           {/* Right */}
           <div className="flex justify-center">
-            <div className="flex h-[320px] w-[320px] items-center justify-center rounded-full bg-blue-100">
+            <div className="mx-auto flex h-[min(80vw,320px)] w-[min(80vw,320px)] items-center justify-center rounded-full bg-blue-100">
               <div className="text-center">
                 <h1 className="text-8xl font-extrabold text-blue-600">
                   404

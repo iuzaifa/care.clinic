@@ -43,7 +43,7 @@ const MissionVision: React.FC<MissionVisionProps> = ({
   const CenterIcon = centerIcon;
 
   return (
-    <section className="bg-slate-50 px-[5vw] py-24">
+    <section className="bg-slate-50 px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-24">
       <div className="mx-auto max-w-7xl">
         <div className="mb-16 text-center">
           <span className="rounded-full bg-blue-100 px-5 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-blue-700">

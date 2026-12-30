@@ -48,7 +48,7 @@ const BlogListSection: React.FC<BlogListSectionProps> = ({
   const recentPosts = posts.slice(0, 3);
 
   return (
-    <section className="bg-white px-[5vw] py-20">
+    <section className="bg-white px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
       <div className="max-w-[1320px] mx-auto">
         {/* Category Filter Tabs */}
         <div className="flex flex-wrap gap-2 mb-12">
@@ -71,7 +71,7 @@ const BlogListSection: React.FC<BlogListSectionProps> = ({
           ))}
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-[2fr_1fr] gap-10">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[2fr_1fr] lg:gap-10">
           {/* Main Grid */}
           <div>
             {paginatedPosts.length > 0 ? (

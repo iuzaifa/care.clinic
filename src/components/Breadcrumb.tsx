@@ -26,13 +26,13 @@ const Breadcrumb: React.FC<BreadcrumbProps> = ({
   const resolvedCurrentPage = currentPage ?? title;
 
   return (
-    <section className="relative overflow-hidden bg-slate-100 border-b-2 border-blue-900/5">
-      <div className="relative">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+    <section className="relative overflow-hidden border-b-2 border-blue-900/5 bg-slate-100">
+      <div className="relative mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8 lg:py-14">
+        <div className="grid grid-cols-1 items-center gap-7 sm:gap-10 lg:grid-cols-2">
           {/* Left: Text Content */}
-          <div className="pl-20">
+          <div className="min-w-0 lg:pl-8 xl:pl-12">
             {/* Breadcrumb trail */}
-            <div className="flex items-center gap-2 text-[13px] font-medium mb-5">
+            <div className="mb-4 flex flex-wrap items-center gap-2 text-[13px] font-medium sm:mb-5">
               <NavLink
                 to="/"
                 className="text-[#2a7fba] hover:text-[#246b9b] transition-colors duration-200"
@@ -43,7 +43,7 @@ const Breadcrumb: React.FC<BreadcrumbProps> = ({
               <span className="text-slate-500">{resolvedCurrentPage}</span>
             </div>
 
-            <h1 className="text-[34px] sm:text-[42px] lg:text-[46px] font-extrabold leading-tight text-slate-900 mb-4">
+            <h1 className="mb-3 text-[clamp(1.9rem,7vw,2.6rem)] font-extrabold leading-tight text-slate-900 sm:mb-4 lg:text-[46px]">
               {title}
             </h1>
 
@@ -84,7 +84,7 @@ const Breadcrumb: React.FC<BreadcrumbProps> = ({
           </div>
 
           {/* Mobile Image */}
-          <div className="lg:hidden rounded-3xl overflow-hidden aspect-[16/10]">
+          <div className="aspect-[16/10] overflow-hidden rounded-2xl sm:rounded-3xl lg:hidden">
             <img
               src={imageSrc}
               alt={imageAlt}

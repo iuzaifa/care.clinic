@@ -29,7 +29,7 @@ const Header = () => {
   return (
     <header className="fixed top-0 left-0 w-full bg-white border-b border-slate-100 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-[76px]">
+        <div className="flex h-[68px] items-center justify-between sm:h-[76px]">
           {/* Logo Section */}
           <NavLink
             to="/"
@@ -89,8 +89,9 @@ const Header = () => {
           {/* Mobile Hamburger Button */}
           <button
             onClick={toggleMenu}
-            className="lg:hidden text-2xl text-slate-700 focus:outline-none z-50"
+            className="lg:hidden z-50 inline-flex min-h-11 min-w-11 items-center justify-center text-2xl text-slate-700 focus:outline-none"
             aria-label="Toggle Menu"
+            aria-expanded={isOpen}
           >
             {isOpen ? <HiX /> : <HiMenu />}
           </button>
@@ -99,7 +100,7 @@ const Header = () => {
 
       {/* Mobile Dropdown Menu Drawer */}
       <div
-        className={`lg:hidden fixed top-[76px] left-0 w-full bg-white border-b border-slate-100 shadow-lg transition-all duration-300 ease-in-out ${
+        className={`lg:hidden fixed top-[68px] sm:top-[76px] left-0 w-full max-h-[calc(100dvh-68px)] sm:max-h-[calc(100dvh-76px)] overflow-y-auto bg-white border-b border-slate-100 shadow-lg transition-all duration-300 ease-in-out ${
           isOpen
             ? "opacity-100 visible translate-y-0"
             : "opacity-0 invisible -translate-y-4"

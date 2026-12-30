@@ -29,9 +29,9 @@ const WhyChooseUs: React.FC<WhyChooseUsProps> = ({
   const displayedPoints = limit ? points.slice(0, limit) : points;
 
   return (
-    <section className="bg-white px-[5vw] py-20">
+    <section className="bg-white px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
       <div
-        className={`max-w-[1320px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center ${
+        className={`mx-auto grid max-w-[1320px] grid-cols-1 items-center gap-8 sm:gap-10 lg:grid-cols-2 lg:gap-12 ${
           reverse ? "lg:[&>*:first-child]:order-2" : ""
         }`}
       >

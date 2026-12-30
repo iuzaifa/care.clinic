@@ -43,7 +43,7 @@ const ContactInfoCards: React.FC<ContactInfoCardsProps> = ({
   items = defaultItems,
 }) => {
   return (
-    <section className="bg-white px-[5vw] pt-20">
+    <section className="bg-white px-4 pt-12 sm:px-6 sm:pt-16 lg:px-8 lg:pt-20">
       <div className="max-w-[1320px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {items.map((item) => (
           <div

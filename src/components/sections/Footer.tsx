@@ -11,7 +11,7 @@ const Footer = () => {
     <>
       <footer className="pt-14 bg-white">
         <div className="max-w-7xl mx-auto px-4 py-10">
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 sm:gap-x-8 sm:gap-y-10 lg:grid-cols-4">
             <FooterItem title="">
               <Link to="/">
                 <img src={logo} alt="Care Clinic" loading="lazy" decoding="async" className="h-10 mb-8" />
@@ -71,7 +71,7 @@ const Footer = () => {
               <div className="w-[150px] border-b-2 border-gray-100 my-3" />
               <div className="mt-5 space-y-4">
                 {contactsData.map((item, idx) => (
-                  <div key={idx} className="grid grid-cols-[80px_1fr] gap-4">
+                  <div key={idx} className="grid grid-cols-[minmax(64px,80px)_minmax(0,1fr)] gap-2 sm:gap-4">
                     <span className="font-semibold text-slate-600">{item.title}:</span>
 
                     <div className="flex flex-col gap-1">
